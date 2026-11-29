@@ -1,7 +1,34 @@
-<head><meta charset="utf-8"><title>Vers : 20261128_1936 </title></head>
-<center>Vers : 20261128_1936 </center>
-<center>Vers : 20261129_0436 </center>
+<head><meta charset="utf-8"><title>Vers : 20261129_0103 </title></head>
+<center>Vers : 20261129_0103 </center>
+<center>Vers : 20261129_1003 </center>
 <br><br><br>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830893)
+#### [워싱턴 포스트, “이란이 미군 공격에 스타링크 활용했다”고 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830892)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [캘파인 온타리오의 212 MW 그린필드 에너지 센터 3호기 가스 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830891)
+#### [스페인, 극우 세력의 집권 가능성이 엿보이는 가운데 총선을 앞두고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830890)
+#### [온두라스 버스 사고로 최소 9명 사망, 28명 부상](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830889)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830888)
+#### [캘파인 온타리오의 212 MW 그린필드 에너지 센터 1호기 가스 화력발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830887)
+#### [워싱턴 포스트 보도에 따르면, 이란이 미군을 공격하는 데 스타링크를 사용했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830886)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [복싱 - 카바옐, 히사를 가볍게 제압하며 WBC 헤비급 타이틀 방어에 성공](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830885)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830884)
+#### [벨기에 동물원, 자이언트 판다 ‘란-란’을 맞이하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830883)
+#### [카바옐, 부상당한 히사를 2라운드에서 KO시키고 WBC 헤비급 타이틀 방어에 성공할까?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830882)
+#### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830881)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830880)
+#### [로빈슨, 안개와 시프린을 제치고 킬링턴 대회 거대 회전 우승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830879)
+#### [천연가스 파이프라인 긴급 공지: 2026년 11월 29일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830878)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830877)
+#### [SAT 주관 기관인 칼리지 보드에 대한 사이버 공격으로 사용자 정보가 유출됐다고 해당 기관이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830876)
+#### [코스타리카가 입국을 거부한 뒤, 알바네세 유엔 특별보고관이 멕시코에 도착했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830875)
+#### [앳코 파워 앨버타의 385 MW 배틀 리버 5 석탄 화력발전소 가동 개시 - 앨버타 ESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830874)
+#### [무바달라 계열 펀드, 브라질 케플러 웨버 지분 9.3% 확보…부분 공개매수 개시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830873)
+#### [아이오와 폭발 사고 이후 EPA가 실시한 수질 검사 결과, 식수 공급원에 납 오염은 없는 것으로 나타났다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830872)
+#### [대만의 여당이 전국적으로 지지율을 확대한 반면, 야당은 타이베이에서 지지율을 유지했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830871)
+#### [모터 레이싱 - 러셀, 실망한 안토넬리를 제치고 카타르 폴 포지션 차지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830870)
+#### [8개국, 팔레스타인 자치정부에 2027년 초까지 선거 실시 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830869)
 #### [이란, 이라크에 국경 간 무역에 대한 미국의 간섭을 거부할 것을 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830868)
 #### [러셀, 안토넬리를 제치고 카타르 폴 포지션 차지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830867)
 #### [미국 북서부 강 유량 74%로 감소 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830866)
@@ -38,30 +65,3 @@
 #### [밀레이의 남대서양 야망, 아르헨티나 군의 한계를 시험하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830836)
 #### [알바니아에서 정부를 반대하는 학생 주도 시위가 폭력 사태로 번졌다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830835)
 #### [어도비 애널리틱스 자료에 따르면, 미국 블랙프라이데이 온라인 쇼핑 매출이 131억 달러로 증가했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830834)
-#### [브라질, 디젤 보조금 1개월 연장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830833)
-#### [EMSC에 따르면, 러시아 캄차카 반도 동부 해안 인근에서 규모 6.7의 지진이 발생했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830832)
-#### [“주거는 권리다”: 선거를 앞두고 마드리드 임차인들의 주요 관심사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830831)
-#### [어도비 애널리틱스(Adobe Analytics) 자료에 따르면, 미국에서 블랙 프라이데이 온라인 쇼핑 매출이 131억 달러로 증가했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830830)
-#### [호주 보수 진영, 빅토리아주에서 노동당을 꺾고 ‘원 네이션’을 물리쳤다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830829)
-#### [알바니아에서 학생들이 주도한 시위가 폭력 사태로 번졌다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830828)
-#### [[속보] 월드 리버티 파이낸셜, 바이낸스가 WLFI 무기한 선물 포지션의 매수·매도 양쪽 포지션을 자동으로 청산한 사실을 인지하고 있다고 밝힘](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830827)
-#### [EU의 수출 제한 조치 속에서 인도 재활용 업체들, 알루미늄 스크랩에 대한 관세 면제를 요구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830826)
-#### [국경없는의사회(MSF), 가자 지구 진료소 밖에서 직원 2명이 사망한 이스라엘의 공습을 규탄](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830825)
-#### [국제사법재판소, 포클랜드 제도 인근에서 영국의 석유 탐사 활동을 중단해 달라는 아르헨티나의 요청 기각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830824)
-#### [인도 경찰이 메타 사무실 밖에서 벌어진 시위를 물대포로 해산시켰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830823)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/META.O/total>
-#### [국제사법재판소, 포클랜드 제도 인근에서 영국의 석유 탐사 활동을 중단해 달라는 아르헨티나의 요청을 기각했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830822)
-#### [대만 여당, 자당 후보가 타이베이 시장 선거에서 패배했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830821)
-#### [이란 최고 지도자의 고문이 X를 통해 이라크가 ‘트럼프의 도구’가 되지 말라고 경고했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830820)
-#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830819)
-#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830818)
-#### [베제키, 랩 기록 경신하며 마르케스로부터 발렌시아 폴 포지션을 빼앗다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830817)
-#### [아이오와 아지드 폭발 사고 이후, 불안에 휩싸인 주민들은 여전히 해명을 요구하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830816)
-#### [샌디훅 총기 난사 사건 발생 수년 후, 미국 대법원이 돌격소총 금지 조항을 다룬 소송을 심리한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830815)
-#### [분석-엘살바도르의 아이티 파병 한 달, 부켈레 대통령은 지지를 얻었지만 성과는 미미하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830814)
-#### [젤렌스키 대통령, “리비아에서 우크라이나가 러시아 선박을 공격한 것은 파트너국들과 사전 조율된 것이 아니다”라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830813)
-#### [대만 언론에 따르면 타이베이 시장이 재선 경쟁에서 개표 결과 선두를 달리고 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830812)
-#### [머스크, 구글이 스페이스X로부터 더 많은 컴퓨팅 용량을 임대하는 데 관심을 보이고 있다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830811)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
-#### [보고서에 따르면, 기상 상황과 공급 불확실성이 인도의 물가 상승을 가속화할 수 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830810)
-#### [ECB, ‘Kurier’와의 언론 인터뷰 내용 공개](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830809)
