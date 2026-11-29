@@ -1,7 +1,34 @@
-<head><meta charset="utf-8"><title>Vers : 20261129_0103 </title></head>
-<center>Vers : 20261129_0103 </center>
-<center>Vers : 20261129_1003 </center>
+<head><meta charset="utf-8"><title>Vers : 20261129_0953 </title></head>
+<center>Vers : 20261129_0953 </center>
+<center>Vers : 20261129_1853 </center>
 <br><br><br>
+#### [극우 세력이 집권 가능성을 내다보는 가운데 스페인에서 총선이 치러진다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830918)
+#### [러시아가 우크라이나 드니프로페트로우스크 주의 한 마을을 점령했다고 통신사들이 보도했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830917)
+#### [BAT, ITC Hotels 지분 매각 검토… 약 2억 4,700만 달러 규모의 블록 거래 추진?- Money Control](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830916)
+#### [알렉스 마르케스, 기관지 경련으로 입원… 발렌시아 그랑프리 불참](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830915)
+#### [이란 분쟁과 생산 능력 격차가 지속되는 가운데 OPEC+는 원유 생산량을 현 수준으로 유지할 전망이다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830914)
+#### [인도는 폭스바겐이 “수입차 부품도 같은 방식으로 경쟁한다”는 주장이 “오해를 불러일으키는 것”이라고 밝혔다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830913)
+#### [[속보] 프로메덱스, 사우디의 벡톤 디킨슨 B.V.와 수술용 제품 유통 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830912)
+#### [중립성 시험대에 오른 스위스, 무기 수출 완화 여부 투표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830911)
+#### [바이낸스, 전통 금융 시장 진출을 위해 주식 거래 서비스 확대 - 블룸버그 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830910)
+#### [필리핀, 북부 연안에서 ‘불법’ 측량 활동을 벌인 중국 선박에 항의](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830909)
+#### [지리, 무역 장벽 위협에도 불구하고 영국 판매량 2배 이상 늘릴 목표 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830908)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830907)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830906)
+#### [온타리오주 브룩필드의 189 MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830905)
+#### [주목해야 할 요인들 - 11월 29일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830904)
+#### [미네소타에서 폭행을 당한 소말리아계 미국인 우버 운전사가 부상으로 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830903)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/UBER.K/total>
+#### [삼성전자, 첫 휴머노이드 로봇 출시 준비에 박차를 가하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830902)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/TSLA.O/total>
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830901)
+#### [[속보 1] 대만 선거 이후 중국, “통일”은 막을 수 없다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830900)
+#### [대만, 중국에 자국의 민주주의 체제를 존중할 것을 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830899)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830898)
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830897)
+#### [트랜스캐나다 온타리오의 226 MW 할턴 힐스 1호 가스 화력발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830896)
+#### [중국, 대만 선거 이후 “통일”은 막을 수 없다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830895)
+#### [소식통에 따르면 브라질 경찰이 전 반코 마스터 CEO를 체포했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830894)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830893)
 #### [워싱턴 포스트, “이란이 미군 공격에 스타링크 활용했다”고 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830892)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
@@ -39,6 +66,10 @@
 #### [그리스, 크레타 섬 인근에서 사망한 이주자 2명의 시신을 수습하고 41명을 구조했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830861)
 #### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830860)
 #### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830859)
+<head><meta charset="utf-8"><title>Vers : 20261129_0953 </title></head>
+<center>Vers : 20261129_0953 </center>
+<center>Vers : 20261129_1853 </center>
+<br><br><br>
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830858)
 #### [프랑스 전역에서 대체로 평화롭게 진행된 시위에서 투표율이 급감했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830857)
 #### [트럼프가 지지하는 ‘월드 리버티’ 암호화폐 토큰, 하룻밤 사이에 약 50% 급락](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830856)
@@ -65,3 +96,42 @@
 #### [밀레이의 남대서양 야망, 아르헨티나 군의 한계를 시험하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830836)
 #### [알바니아에서 정부를 반대하는 학생 주도 시위가 폭력 사태로 번졌다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830835)
 #### [어도비 애널리틱스 자료에 따르면, 미국 블랙프라이데이 온라인 쇼핑 매출이 131억 달러로 증가했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830834)
+#### [브라질, 디젤 보조금 1개월 연장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830833)
+#### [EMSC에 따르면, 러시아 캄차카 반도 동부 해안 인근에서 규모 6.7의 지진이 발생했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830832)
+#### [“주거는 권리다”: 선거를 앞두고 마드리드 임차인들의 주요 관심사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830831)
+#### [어도비 애널리틱스(Adobe Analytics) 자료에 따르면, 미국에서 블랙 프라이데이 온라인 쇼핑 매출이 131억 달러로 증가했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830830)
+#### [호주 보수 진영, 빅토리아주에서 노동당을 꺾고 ‘원 네이션’을 물리쳤다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830829)
+#### [알바니아에서 학생들이 주도한 시위가 폭력 사태로 번졌다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830828)
+#### [[속보] 월드 리버티 파이낸셜, 바이낸스가 WLFI 무기한 선물 포지션의 매수·매도 양쪽 포지션을 자동으로 청산한 사실을 인지하고 있다고 밝힘](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830827)
+#### [EU의 수출 제한 조치 속에서 인도 재활용 업체들, 알루미늄 스크랩에 대한 관세 면제를 요구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830826)
+#### [국경없는의사회(MSF), 가자 지구 진료소 밖에서 직원 2명이 사망한 이스라엘의 공습을 규탄](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830825)
+#### [국제사법재판소, 포클랜드 제도 인근에서 영국의 석유 탐사 활동을 중단해 달라는 아르헨티나의 요청 기각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830824)
+#### [인도 경찰이 메타 사무실 밖에서 벌어진 시위를 물대포로 해산시켰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830823)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/META.O/total>
+#### [국제사법재판소, 포클랜드 제도 인근에서 영국의 석유 탐사 활동을 중단해 달라는 아르헨티나의 요청을 기각했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830822)
+#### [대만 여당, 자당 후보가 타이베이 시장 선거에서 패배했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830821)
+#### [이란 최고 지도자의 고문이 X를 통해 이라크가 ‘트럼프의 도구’가 되지 말라고 경고했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830820)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830819)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830818)
+#### [베제키, 랩 기록 경신하며 마르케스로부터 발렌시아 폴 포지션을 빼앗다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830817)
+#### [아이오와 아지드 폭발 사고 이후, 불안에 휩싸인 주민들은 여전히 해명을 요구하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830816)
+#### [샌디훅 총기 난사 사건 발생 수년 후, 미국 대법원이 돌격소총 금지 조항을 다룬 소송을 심리한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830815)
+#### [분석-엘살바도르의 아이티 파병 한 달, 부켈레 대통령은 지지를 얻었지만 성과는 미미하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830814)
+#### [젤렌스키 대통령, “리비아에서 우크라이나가 러시아 선박을 공격한 것은 파트너국들과 사전 조율된 것이 아니다”라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830813)
+#### [대만 언론에 따르면 타이베이 시장이 재선 경쟁에서 개표 결과 선두를 달리고 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830812)
+#### [머스크, 구글이 스페이스X로부터 더 많은 컴퓨팅 용량을 임대하는 데 관심을 보이고 있다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830811)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [보고서에 따르면, 기상 상황과 공급 불확실성이 인도의 물가 상승을 가속화할 수 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830810)
+#### [ECB, ‘Kurier’와의 언론 인터뷰 내용 공개](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830809)
+#### [국경없는의사회(MSF), 이스라엘 공습으로 가자지구 한 진료소 밖에서 직원 2명 사망했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830808)
+#### [러시아는 지난밤 우크라이나 드론 1,246대를 격추했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830807)
+#### [머스크는 구글이 스페이스X로부터 더 많은 컴퓨팅 용량을 임대하는 데 관심을 보이고 있다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830806)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [엔브리지 온타리오의 182 MW 언더우드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830805)
+#### [내부 소식통에 따르면, 이란이 가수를 채찍질한 것은 우려를 품은 강경파들이 보낸 경고였다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830804)
+#### [[속보] 게르베, 채권단과의 자금 조달 계약 수정 및 연장 합의 최종 확정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830803)
+#### [[업데이트 1] FT 보도에 따르면, 미군이 이번 달 영국 공군 기지에서 드론을 격퇴했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830802)
+#### [캘파인 온타리오의 212 MW 그린필드 에너지 센터 1호 가스 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830801)
+#### [비스레리 제품에서 박테리아가 검출되면서 인도의 생수 단속이 확대되고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830800)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/KO/total>
+#### [트랜살타 온타리오의 200MW 멜란크톤(아마란스) 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2830799)
