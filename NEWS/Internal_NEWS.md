@@ -1,7 +1,32 @@
-<head><meta charset="utf-8"><title>Vers : 20261205_1726 </title></head>
-<center>Vers : 20261205_1726 </center>
-<center>Vers : 20261206_0226 </center>
+<head><meta charset="utf-8"><title>Vers : 20261205_2351 </title></head>
+<center>Vers : 20261205_2351 </center>
+<center>Vers : 20261206_0851 </center>
 <br><br><br>
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838830)
+#### [언론 보도에 따르면, 미군이 이란 인근에서 추락한 전투기 사건과 관련된 아군 오발 사고를 조사 중이라고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838829)
+#### [미국 해군 제독, 중국의 “뻔뻔한” 무기 실험이 우주전의 실체를 드러냈다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838828)
+#### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838827)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838826)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838825)
+#### [브라질의 루라 전 대통령이 경미한 시술을 받았으며, 월요일에 업무에 복귀할 것으로 예상된다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838824)
+#### [파키스탄 금광 습격 사건에서 인질이 잡히는 장면으로 보이는 영상이 공개됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838823)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838822)
+#### [오스트리아의 하저, 비버 크릭 슈퍼-G 우승으로 월드컵 첫 우승 달성](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838821)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838820)
+#### [[속보] 퀀티넘, 영국 정부가 내결함성 양자 컴퓨팅 기술 발전을 위해 자사를 선정했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838819)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/QNT.O/total>
+#### [바릭 마이닝, 8명 사망 사고로 파키스탄 레코 디크 프로젝트 중단](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838818)
+#### [천연가스 파이프라인 긴급 공지: 2026년 12월 6일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838817)
+#### [미국 북서부 강 유수량은 76%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838816)
+#### [[속보] 앤트로픽과 오픈AI, 최근 암호학 분야의 발전에 관한 공동 성명 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838815)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
+#### [미국 대법원, 포트 후드 총기 난사범의 사형 집행 기각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838814)
+#### [오픈AI와 앤트로픽, 암호학 공격 방지를 위한 노력 가속화](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838813)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
+#### [IAEA, 자포리자 원전 인근에서 중요한 보수 작업 완료했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838812)
+#### [연료 부족으로 순찰선이 운항을 중단하면서 쿠바에서 바다거북 밀렵이 급증하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838811)
+#### [프랑스 출신 하자르의 첫 F1 폴 포지션에 해밀턴, 기쁨 감추지 못해](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838810)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838809)
 #### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838808)
 #### [아일랜드, 자동차 이산화탄소 배출량에 관한 새로운 제안 내놓아, “메이드 인 유럽”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838807)
 #### [중국, 남중국해에서 필리핀 선박에 물대포를 사용했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838806)
@@ -43,29 +68,3 @@
 #### [RIA 보도에 따르면, 우크라이나군의 공격으로 루한스크 주 러시아 점령 지역에서 3명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838773)
 #### [벨기에 총리, 월요일 연정 예산 협상 소집](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838772)
 #### [영국 MI6 국장, AI의 위험성 경고…러시아와의 갈등은 “피할 수 없는 것이 아니다”라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838771)
-#### [크렘린은 유럽인들에게 모스크바를 방문하라는 제안이 여전히 유효하다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838770)
-#### [위기가 심화되는 가운데, 쿠바의 멸종 위기에 처한 바다거북들은 스스로 살아남아야 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838769)
-#### [이번 주 브레이킹뷰스: 시장에 대한 간섭](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838768)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/0100.HK/total>
-#### [가나 여성의 고통스러운 경험이 미국 대법원의 추방 관련 공방에서 걸린 이해관계를 여실히 보여준다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838767)
-#### [맨주먹 격투가 매그돈, 링 위에서 쓰러진 뒤 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838766)
-#### [NSA의 경고에 따라 구글과 모질라, 널리 사용되는 암호화 표준 폐기 추진](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838765)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
-#### [이탈리아 의료진, 예산 삭감 및 인력 부족에 항의하며 시위](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838764)
-#### [루이지 망지오네, 건강보험사 CEO 살해 사건에 대해 징역 25년을 구형](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838763)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/UNH/total>
-#### [[속보 1] 호르무즈 해협 교란으로 카타르 ‘노스 필드’ 확장 사업 지연될 전망…장관 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838762)
-#### [[속보 1] 스카이 뉴스 보도에 따르면, 채널 4가 다큐멘터리 논란 속에서 이사회를 개편했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838761)
-#### [UKMTO에 따르면, 아랍에미리트(UAE) 디바 앞바다에 정박 중이던 유조선이 발사체에 피격되었다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838760)
-#### [젤렌스키 대통령, “러시아의 우크라이나 공격으로 4명 사망”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838759)
-#### [[속보] 바이낸스 공동 CEO 리처드 텡, “사용자 자산은 안전하다”… 양자 컴퓨터가 비트코인, 이더리움 및 기타 주요 네트워크의 암호화 체계를 해독할 수 있다는 증거는 없다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838758)
-#### [바이낸스, 암호화폐 업계가 AI 기반 암호화 위협에 대비할 수 있도록 돕기 위해 1,000만 달러 규모의 프로그램 출범](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838757)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
-#### [스카이 뉴스 보도에 따르면, 채널 4가 다큐멘터리 논란 속에서 이사회를 개편했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838756)
-#### [채널 4의 비상임 이사 3명, 전 BBC 진행자 휴 에드워즈 관련 방송 프로그램 논란 속에 다음 달 사임 예정 - 스카이 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838755)
-#### [호르무즈 해협 교란으로 카타르 ‘노스 필드 웨스트’ 확장 사업 지연될 전망, 장관 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838754)
-#### [이란 군 당국, 미군 F-16 추락 원인을 아군 오발로 지목… 메흐르 통신, 이란이 전투기를 격추했다는 주장 철회](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838753)
-#### [AI 및 양자 위협이 증가함에 따라 이탈리아, 기업들에 암호화 시스템 현황 파악 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838752)
-#### [블룸버그 보도에 따르면, 스텔란티스의 주요 주주들이 CEO에 대한 지지를 재확인했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838751)
-#### [[속보] 바이낸스, 초기 투자액 1,000만 달러 이상을 투입해 양자 컴퓨팅 시대 대비 지원 프로그램을 마련 중이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838750)
-#### [영국 MI6 국장, AI의 위험성 경고…러시아와의 갈등은 “피할 수 없는 것이 아니다”라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838749)
