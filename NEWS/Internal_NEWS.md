@@ -1,7 +1,22 @@
-<head><meta charset="utf-8"><title>Vers : 20261205_2351 </title></head>
-<center>Vers : 20261205_2351 </center>
-<center>Vers : 20261206_0851 </center>
+<head><meta charset="utf-8"><title>Vers : 20261206_0601 </title></head>
+<center>Vers : 20261206_0601 </center>
+<center>Vers : 20261206_1501 </center>
 <br><br><br>
+#### [인도의 스파이스젯, 1~3월 분기 7,600만 달러의 적자 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838845)
+#### [[속보] 스파이스젯, 4분기 영업총수익 13,617.55백만 루피 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838844)
+#### [니달 하산의 사형 집행: 로이터 통신의 목격자 증언](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838843)
+#### [주목해야 할 요인들 - 12월 6일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838842)
+#### [중국, 남중국해에서 필리핀 선박에 물대포 발사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838841)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838840)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838839)
+#### [CIA 국장, “러시아는 봄이 될 때까지 우크라이나 전쟁 종식을 위한 협상을 검토하지 않을 것”이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838838)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838837)
+#### [로이터 통신 목격자, 포트 후드 총격 사건을 “초현실적인 경험”이라고 표현](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838836)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838835)
+#### [미국 국방장관, 국방부 예산 대폭 증액을 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838834)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838833)
+#### [영국 정보기관 수장은 러시아의 허위 정보에 대처하는 데 영국이 상당한 어려움을 겪을 것이라고 말했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838832)
+#### [브라질 전 대통령 보우소나루, 병원에서 퇴원](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838831)
 #### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838830)
 #### [언론 보도에 따르면, 미군이 이란 인근에서 추락한 전투기 사건과 관련된 아군 오발 사고를 조사 중이라고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838829)
 #### [미국 해군 제독, 중국의 “뻔뻔한” 무기 실험이 우주전의 실체를 드러냈다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838828)
@@ -50,21 +65,3 @@
 #### [사우디 주도의 연합군은 후티 반군이 장악한 사나에 있는 석유 시설에서 민간인들이 대피할 것을 촉구했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838788)
 #### [[속보] 프리덤 홀딩스, 증권당국의 혐의를 부인하며 법정에서 입장을 옹호할 것](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838787)
 #### [인도 재무장관, 2027 회계연도 재정적자 목표 달성 자신감 표명](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838786)
-#### [비트코인, 13.8% 하락한 41,399달러 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838785)
-#### [인도 IOC, 18억 달러 규모의 친환경 암모니아 및 석유화학 프로젝트 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838784)
-#### [[속보 1] 크렘린, 유럽 측에 우크라이나 회담에 대한 입장을 명확히 해줄 것을 요구했다고 국영 매체 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838783)
-#### [미국, 가속 이상 주장을 이유로 테슬라 차량 220만 대 리콜을 요구한 청원을 기각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838782)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/TSLA.O/total>
-#### [UKMTO, “아랍에미리트(UAE) 푸자이라 해상에서 신원 미상의 투사체에 유조선 피격”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838781)
-#### [러시아의 우크라이나 공격으로 4명 사망, 주요 댐이 공격 대상에 올라](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838780)
-#### [트럼프, 이란 인근에서 전투기 추락 사고 발생 후 미국 F-16 조종사가 “상태가 매우 양호하다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838779)
-#### [세계은행은 최빈국을 위한 사상 최대 규모인 1,000억 달러 규모의 자금 조달을 달성하는 것을 목표로 하고 있다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838778)
-#### [망지오네, CEO 살해 혐의에 대해 미국 판사에게 25년 이하의 형량을 요청](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838777)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/UNH/total>
-#### [NHTSA, 갑작스러운 의도치 않은 가속 문제와 관련해 약 220만 대의 테슬라 차량에 대한 결함 신고를 종결했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838776)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/TSLA.O/total>
-#### [노리스, F1 시즌 마지막 자유 연습 주행에서 최고 기록 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838775)
-#### [[속보] NHTSA, 테슬라 차량 약 220만 대에 대한 결함 제소 건 종결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838774)
-#### [RIA 보도에 따르면, 우크라이나군의 공격으로 루한스크 주 러시아 점령 지역에서 3명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838773)
-#### [벨기에 총리, 월요일 연정 예산 협상 소집](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838772)
-#### [영국 MI6 국장, AI의 위험성 경고…러시아와의 갈등은 “피할 수 없는 것이 아니다”라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2838771)
