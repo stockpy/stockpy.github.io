@@ -1,7 +1,42 @@
-<head><meta charset="utf-8"><title>Vers : 20261212_2139 </title></head>
-<center>Vers : 20261212_2139 </center>
-<center>Vers : 20261213_0639 </center>
+<head><meta charset="utf-8"><title>Vers : 20261213_0926 </title></head>
+<center>Vers : 20261213_0926 </center>
+<center>Vers : 20261213_1826 </center>
 <br><br><br>
+#### [분석-우크라이나, 러시아의 공습으로 고통받는 가운데 전장에서 반격에 나서다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846831)
+#### [인도의 마루티 스즈키, 협력사 시설 화재로 인한 생산 차질 우려 표명](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846830)
+#### [세르비아, 폭발물 공장 폭발 원인 규명 나서…주민들 잔해 수색 중](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846829)
+#### [세르비아, 폭발물 공장 폭발 원인 규명에 나서…주민들은 잔해 속에서 수색 작업](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846828)
+#### [이란, 호르무즈 해협에서 유조선 3척이 해군 기뢰에 부딪혔다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846827)
+#### [푸틴, 러시아가 ‘사르마트’ 핵미사일을 실전 배치했다고 밝혀 - 타스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846826)
+#### [인도 동물원에서 탈출한 호랑이가 무사히 다시 포획됐다고 장관이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846825)
+#### [러시아는 우크라이나 오데사 인근에서 화물선 3척을 공격했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846824)
+#### [사우디 기업 킹덤 홀딩(Kingdom Holding)이 38억 달러에 리야드 은행 지분 17%를 인수할 계획이다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846823)
+#### [아스트라제네카, 비만 치료제 제조사 ‘리듬(Rhythm)’을 100억 달러에 인수하는 계약 체결 임박…파이낸셜타임스 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846822)
+#### [[속보] 자지라 항공, 신형 A320-Neo 항공기 1대 인도 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846821)
+#### [[속보] 발라드나(Baladna) 자회사, 시리아 내 설탕 생산 프로젝트 타당성 조사 위해 카이세리 셰케르(Kayseri ?eker)와 양해각서(MoU) 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846820)
+#### [파이낸셜타임스(FT) 보도에 따르면, 아스트라제네카가 희귀질환 전문 바이오테크 기업 리듬(Rhythm)을 100억 달러에 인수하는 계약을 거의 마무리 단계에 접어들었다고 한다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846819)
+#### [[속보] 아스트라제네카, 희귀질환 바이오테크 기업 리듬 파마슈티컬스 인수 위해 100억 달러 규모 거래 마무리 단계 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846818)
+#### [인도 산림부 장관, 인도 동물원에서 탈출한 호랑이가 무사히 다시 포획되었다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846817)
+#### [공화당, 루이지애나 결선 투표에서 승리하며 미국 하원 의석 수 최종 균형 확정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846816)
+#### [주목할 요인 - 12월 13일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846815)
+#### [[속보] CMS 에너지, 2027년 만기 3.45% 선순위 채권 공개매수 결과 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846814)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/CMS/total>
+#### [미국 언론, 공화당 블레이크 미게즈가 루이지애나주 제6선거구에서 승리할 것으로 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846813)
+#### [미국 언론, 공화당 게브 피어먼트가 루이지애나주 제5선거구 결선 투표에서 승리할 것으로 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846812)
+#### [캘파인 온타리오의 212 MW 그린필드 에너지 센터 3호기 가스 화력발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846811)
+#### [치명적인 총격 사건이 발생한 현장에서 “폭동 현장을 도주한” 혐의로 극우 성향의 급진주의자 랭이 구금됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846810)
+#### [그리브스, 세계 다트 선수권 대회에서 상대에게 완승을 거둔 최초의 여성 선수가 되다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846809)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846808)
+#### [세르비아 국방 시설에서 발생한 폭발로 중국인 근로자 20여 명 부상…대사관 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846807)
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846806)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846805)
+#### [달러 부족으로 말라위의 의료 시스템이 위기에 몰렸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846804)
+#### [갱단 폭력을 피해 도망친 아이티인들이 안전한 곳으로 이송되는 가운데, 충돌로 인해 수천 명이 집을 떠나야 했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846803)
+#### [영국의 번햄, 야심 찬 AI 목표를 안고 G20에 참석한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846802)
+#### [“세계화 시대는 끝났다”, 밴스, G20을 앞두고 CEO들에게 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846801)
+#### [캐나다와 인도, 회담 후 대규모 무역 협정 체결에 한 걸음 더 다가서](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846800)
+#### [카니 총재, “캐나다가 인도와의 무역 협정 협상을 마무리했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846799)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846798)
 #### [알파인 스키 - 오스트리아의 후터, 비버 크릭 활강에서 2연속 우승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846797)
 #### [북한은 일본의 미사일 배치가 자국의 전략 무기의 표적이 될 것이라고 경고했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846796)
 #### [[업데이트 1] WSJ 보도에 따르면 펩시코 이사회, 라구아르타 CEO 후임자 물색 중](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846795)
@@ -34,6 +69,10 @@
 #### [여자 월드컵 조 추첨이 끝났지만, 동일 임금에 대한 논란은 여전히 불거지고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846774)
 #### [미국 북서부 강 유수량은 76%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846773)
 #### [푸틴 대통령의 특사 드미트리예프, G20 정상회의 기간 중 미국 관리들과 회담 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846772)
+<head><meta charset="utf-8"><title>Vers : 20261213_0926 </title></head>
+<center>Vers : 20261213_0926 </center>
+<center>Vers : 20261213_1826 </center>
+<br><br><br>
 #### [파이낸셜타임스(FT) 보도에 따르면, 트럼프는 젤렌스키에게 평화 협상을 위해 모스크바를 방문할 것을 촉구했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846771)
 #### [[속보 1] 백악관, “트럼프 대통령, G20 정상회의 기간 중 베트남과 무역 협정 서명할 예정”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846770)
 #### [멕시코, 부패 수사 대상인 주지사들의 계좌를 동결하는 조치에 나서다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846769)
@@ -73,3 +112,33 @@
 #### [의료진에 따르면, 이스라엘의 공습으로 어머니가 사망한 뒤 가자지구의 한 영아가 제왕절개 수술을 통해 태어났다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846740)
 #### [세르비아 폭발물 공장 폭발 사고 사망자 수가 11명으로 늘어났다고 긴급구조대장이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846739)
 #### [PGL, LOT 폴란드 항공의 외부 서비스 제공업체가 사이버 공격을 당했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846738)
+#### [우크라이나 군 당국은 러시아 노브고로드 지역의 한 전자제품 공장을 공습했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846737)
+#### [소규모 연구에서 J&J의 혈액암 병용 요법, 모든 환자의 종양 크기를 줄였다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846736)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/JNJ/total>
+#### [이탈리아, EU의 탄소 시장 개편 시도에 제동을 걸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846735)
+#### [세르비아 바리치 폭발물 단지에 관한 주요 사실](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846734)
+#### [[속보] 영국 원자력청, 사이버 공격 피해 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846733)
+#### [일본의 한 동물원에서 외로운 원숭이 ‘펀치’를 추모하는 사람들이 꽃을 바쳤다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846732)
+#### [일본의 한 동물원에서 외로운 원숭이 ‘펀치’를 추모하는 사람들이 꽃을 바쳤다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846731)
+#### [파이낸셜 타임스(FT), 영국 원자력청이 사이버 사고를 당했다고 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846730)
+#### [세르비아 폭발물 공장 폭발로 7명 사망…경찰 관계자 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846729)
+#### [엔브리지 온타리오의 182 MW 언더우드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846728)
+#### [트랜살타 온타리오의 200MW 멜란크톤(아마란스) 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846727)
+#### [국영 매체 보도에 따르면, 세르비아 국방 시설에서 발생한 폭발 사고로 중국인 14명이 병원으로 이송되었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846726)
+#### [어려움을 겪고 있는 중도좌파 정당 SPD의 지도자로 동독 주 총리가 지명됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846725)
+#### [모터 레이싱 - 심판위원회, 맥라렌 F1의 항소 기각… 레드불, 2026년 챔피언십 3위 유지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846724)
+#### [중국, 커넥티드카 보안 법안과 관련해 GM 등 미국 자동차 제조사들 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846723)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/GM.O/total>
+#### [기록상 세계 최고령자가 117세를 일기로 별세했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846722)
+#### [Coatue 공동 대표 피터 월리스의 퇴진으로 1,000억 달러 규모 헤지펀드에 지각변동 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846721)
+#### [루이지애나 결선 투표로 미국 하원의 최종 의석 배분이 결정될 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846720)
+#### [이번 주 브레이킹뷰스: 비관론이 가져다주는 이익](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846719)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
+#### [기계가 한때 인간만의 전유물이었던 문제들을 해결함에 따라 AI가 수학계를 뒤흔들고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846718)
+#### [나오미 클라인과 아스트라 테일러가 이야기하는 종말의 정치학](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846717)
+#### [세르비아 방위산업 시설에서 발생한 폭발로 700명이 부상하고 여러 명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846716)
+#### [중국, 커넥티드카 보안 법안과 관련해 GM 등 미국 자동차 제조사들 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846715)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/GM.O/total>
+#### [크레스트 니콜슨, 시티의 베테랑 폴 레스터를 신임 회장으로 선임할 예정 - 스카이 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846714)
+#### [심판위원회, 맥라렌 F1의 항소를 기각… 레드불, 2026년 챔피언십 3위 유지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846713)
+#### [FIA, 러시아 자동차 연맹에 우크라이나 내 사무소 폐쇄 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846712)
