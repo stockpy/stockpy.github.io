@@ -1,148 +1,95 @@
-<head><meta charset="utf-8"><title>Vers : 20261214_0134 </title></head>
-<center>Vers : 20261214_0134 </center>
-<center>Vers : 20261214_1034 </center>
+<head><meta charset="utf-8"><title>Vers : 20261214_1655 </title></head>
+<center>Vers : 20261214_1655 </center>
+<center>Vers : 20261215_0155 </center>
 <br><br><br>
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846975)
-#### [거래자들이 주요 중앙은행들의 잇따른 결정을 기다리는 가운데 달러화 강세](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846974)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846973)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846972)
-#### [CEO가 약 9억 달러 규모의 비공개화 제안을 내놓은 후 마스 그룹 주가 급등](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846971)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
-#### [베이커 휴즈, 35억 달러 규모 거래로 해저 사업부를 엑스프로에 매각하기로 합의](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846970)
-#### [[속보] 서던 크로스 골드, 1억 5천만 달러 규모의 유상증자 추진을 위해 법인을 통합](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846969)
-#### [일본의 구두 개입에도 불구하고 USD/JPY는 여전히 높은 수준을 유지하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846968)
-#### [호주의 임리코어 메디컬, 암스테르담 병원에 심장 영상 시스템 판매 소식에 주가 상승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846967)
-#### [원자재의 장중 목표치/주요 수준](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846966)
-#### [[속보] 패러데이 퓨처 인텔리전트 일렉트릭, 자동차 사업 및 자산에 대한 입찰을 공고하며 AI 전기차 제조 사업에서 철수한다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846965)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/FFAI.O/total>
-#### [[속보] 아이오닉 레어어스, 유럽연합 집행위원회가 벨파스트 시설에 ‘전략적 프로젝트’ 지위를 부여했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846964)
-#### [금, 1주일 만에 최저치에서 반등…연준 금리 전망이 주목받고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846963)
-#### [[속보] 중국 고속 전송 장비, 난징 기어사가 난징 고속 지분 매각 예정이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846962)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/0658.HK/total>
-#### [베이커 휴즈, 35억 달러 규모 거래로 압력 시스템 사업부를 엑스프로에 매각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846961)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/XPRO.K/total>
-#### [아시아 증시 반등, 중앙은행과 엔비디아에 시선 집중](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846960)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/MU.O/total>
-#### [[속보] 엑스프로(Expro), 베이커 휴즈(Baker Hughes)의 해저 및 플렉시블 사업부 인수… 통합 해양·해저 솔루션 분야의 새로운 글로벌 선도 기업 탄생](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846959)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/XPRO.K/total>
-#### [[속보] 베이커 휴즈, 해저 및 지상 압력 시스템 사업부를 엑스프로에 35억 달러에 매각하는 계약을 체결하며 포트폴리오 전환을 가속화](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846958)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BKR.O/total>
-#### [민주당, 2028년 전당대회 개최지로 필라델피아 선정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846957)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846956)
-#### [[속보 1] 일본 기업 심리 호전…일본은행 탄칸 조사 결과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846955)
-#### [[속보] 보잉과 선 푸꾸옥 항공, 최대 20대의 777X 항공기 주문 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846954)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BA/total>
-#### [영국의 번햄, G20에서 우크라이나 문제로 푸틴을 강력히 규탄하겠다고 다짐](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846953)
-#### [[속보] 헌팅턴, 사회공학 방식의 사이버 보안 사고 조사 중이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846950)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/HBAN.O/total>
-#### [라이트무브(Rightmove)에 따르면, 영국의 매도 희망가가 2012년 이후 같은 시기에 가장 큰 폭으로 하락한 것으로 나타났다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846949)
-#### [영국 군 수장이 “러시아가 2027년에 우크라이나에 대한 공격과 하이브리드 전쟁을 강화할 것”이라고 경고할 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846948)
-#### [1월 29일까지의 정부 채권 입찰](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846952)
-#### [1월 29일까지의 신흥시장 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846951)
-#### [1월 31일까지의 주요 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846947)
-#### [호주의 OFX 그룹, 영국 알라카잠(Alakazam)과의 인수 협상이 결렬되며 6주여 만에 최저치 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846946)
-#### [컴캐스트, 스트리밍 서비스 ‘피콕’의 명칭 변경 검토 중 - 블룸버그 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846945)
-#### [G20 회의에서 트럼프 대통령은 프랑스, 이탈리아 정상 및 사우디 국방장관과 회담할 것이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846944)
-#### [일본은행(BOJ) 탄칸: 일본 기업들, 1년 후 소비자물가지수(CPI)가 2.5% 상승할 것으로 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846943)
-#### [일본 탄칸 대형 제조업체 12월 경기 전망 지수 +27](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846942)
-#### [아시아 시장 전망-유가 하락으로 위험 선호 심리가 고조되나, 연준의 매파적 기조가 부담으로 작용](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846941)
-#### [호주 총리, 잇따르는 사이버 공격 속에서 인공지능에 대한 인간의 통제를 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846940)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
-#### [옥스팜, G20 모의 회담 개최… 지도자들에게 불평등 해소 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846939)
-#### [- China Moly <603993.SS>의 마진 매수 잔고는 8,533(x10,000) 위안, 공매도 물량은 13(x10,000) 주입니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846938)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/603993.SS/total>
-#### [- 피닉스 미디어 <601928.SS>의 마진 매수 잔고는 973(x10000) 위안, 공매도 물량은 5(x10000) 주입니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846937)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/601928.SS/total>
-#### [중국의 시진핑, 마이애미에서 EU의 코스타 및 폰 데어 라이엔과 회동](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846936)
-#### [분석-시진핑의 중국에서 권력이 안고 있는 고독](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846935)
-#### [분석-정부의 개입으로 한때 열기를 띠었던 아시아의 AI 거래 시장에 의구심이 커지고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846934)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/index/.TWII>
-#### [아직 아시아 반도체 제조사들을 배제해서는 안 된다: 마니시 라이차우두리](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846933)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/META.O/total>
-#### [[속보] BP, 최대 36억 달러 규모의 거래로 북해 사업부를 세리카 에너지에 매각하기로 합의](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846932)
-#### [알파인 스키 - 고지아, 격렬한 활강을 잘 헤쳐나가며 월드컵 통산 30승 달성](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846931)
-#### [[속보] 세리카 에너지, 영국 대륙붕 내 클레어(Clair), 스키할리온(Schiehallion), ETAP 허브에 대한 BP의 지분 인수를 발표하며, 영국 북해에 상장 기업을 설립할 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846930)
-#### [[속보 1] 바하마 전 경찰청장, 자금세탁 및 마약 혐의로 미국 법원에 기소될 예정이라고 대사가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846929)
-#### [NZD/USD는 안정세를 보이고 있으나, 소매 판매 동향은 경고 신호를 보내고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846928)
-#### [[속보] 존슨앤드존슨, 블렉시메닙이 KMT2AR 양성 재발·난치성 급성 골수성 백혈병(AML) 환자 51.2%와 NPM1M 양성 환자 40.4%에서 완전 관해 달성했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846927)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/JNJ/total>
-#### [바하마 전 경찰청장, 자금세탁 및 마약 혐의로 미국 법원에 기소될 예정이라고 대사가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846926)
-#### [캐나다의 폴 마틴 전 총리, 향년 88세로 별세](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846925)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846924)
-#### [분석-일본은행(BOJ)의 시장에 대한 ‘마법 같은’ 지침의 시대는 이제 끝날지도 모른다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846923)
-#### [영국의 번햄, 주문형 TV 이용자에 대한 수신료 추가 부과를 통한 BBC 자금 조달 가능성 일축](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846922)
-#### [애스턴 마틴 F1 팀, 공격용 드론 제조사 온다스(Ondas Inc.)와의 협력 관계를 종료했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846921)
-#### [캐나다의 전 총리 폴 마틴이 별세했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846920)
-#### [AUD/USD, AI 관련 공포가 당분간 누그러지면서 강세](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846919)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846918)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846917)
-#### [알제리, 화요일까지 마감인 밀 입찰 공고 발표…거래업자들 전](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846916)
-<head><meta charset="utf-8"><title>Vers : 20261214_0134 </title></head>
-<center>Vers : 20261214_0134 </center>
-<center>Vers : 20261214_1034 </center>
-<br><br><br>
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846915)
-#### [거래업자들에 따르면 알제리가 제분용 밀 구매를 위한 입찰을 공고했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846914)
-#### [BUZZ-IMM: 호주달러와 영국파운드 매수, 엔화와 캐나다달러 매도 속에 달러 매수 포지션이 소폭 감소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846913)
-#### [BP의 미국 셰일 사업부, SOCAR와 천연가스 자산에 관한 합의 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846912)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846911)
-#### [주말 뉴스-연준의 매파적 발언, G20, 캐나다-인도 무역 협정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846910)
-#### [고지아, 격렬한 활주를 잘 헤쳐나가며 월드컵 통산 30승 달성](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846909)
-#### [본, 눈꺼풀의 암세포 제거 수술 받아](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846908)
-#### [천연가스 파이프라인 긴급 공지: 2026년 12월 14일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846907)
-#### [폭발로 세르비아 교외 지역이 폐허가 된 가운데, 충격에 휩싸인 생존자들이 재건에 나서다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846906)
-#### [영국의 번햄, G20에서 우크라이나 문제를 놓고 푸틴을 강력히 규탄하겠다고 다짐](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846905)
-#### [인도 스파이스젯, 실적 발표 및 자금 조달을 위한 경쟁 속에서 SRGA & Co를 새로운 감사법인으로 선정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846904)
-#### [12월 13일 일요일 오후 2시 46분(미국 동부 표준시) 로이터 미국 스포츠 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846903)
-#### [BP의 미국 셰일 사업부, SOCAR와 천연가스 자산에 관한 합의 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846902)
-#### [BUZZ-재방송-호주 달러의 위험 요인, 파운드화 약세 압력, USD/JPY 상승 제한](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846901)
-#### [영국, NATO에 국방비 정의 확대 촉구…파이낸셜타임스 보도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846900)
-#### [[속보] BP, Bpx Energy와 SOCAR가 미국 천연가스 개발을 위한 합의에 도달했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846899)
-#### [BUZZ-COMMENT-이번 주 전망-주요 금리 결정, G20 정상회의, 잠정 PMI](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846898)
-#### [인도 스파이스젯, 실적 발표 및 자금 조달을 위한 경쟁 속에서 SRGA & Co를 새로운 감사법인으로 선정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846897)
-#### [모닝스타, 호주 잉제니아의 공정가치 유지…피트 인수 가능성 높아졌다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846896)
-#### [존슨 하원의장, “농업법안의 ‘문제점’을 해결하기 위한 조치”를 하원에서 검토할 것이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846895)
-#### [[속보] 스파이스젯, 2026년 12월 13일부로 M/S. S R G A & Co.를 법정 감사인으로 선임](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846894)
-#### [[속보 1] 스카이 뉴스 보도에 따르면, BP가 북해 사업부를 세리카 에너지에 매각하는 계약을 거의 마무리 단계에 접어들었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846893)
-#### [뉴욕 시장, NBC와의 인터뷰에서 “리앙 살해 사건이 반아시아인 폭력 문제에 대한 논의를 촉발시켰다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846892)
-#### [[속보 1] 이스라엘의 아이젠코트, 이달 플로리다에서 트럼프와 회동할 전망…관계자 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846891)
-#### [[속보] 스파이스젯, 감사위원회가 칼야니왈라와 미스트리의 법정 감사인 사임안을 심의 중이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846890)
-#### [미국 북서부 강 유수량은 76%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846889)
-#### [스카이 뉴스 보도에 따르면, BP가 북해 사업 부문을 세리카 에너지에 매각하는 계약을 거의 마무리 단계에 접어들었다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846888)
-#### [[속보] BP, 북해 사업부를 런던 증시에 상장된 세리카 에너지(Serica Energy)에 매각하는 계약을 거의 마무리 단계에 접어들었다 - X(구 트위터)의 스카이 뉴스 기자](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846887)
-#### [이스라엘의 아이젠코트, 다음 주 트럼프와 회동할 전망…관계자 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846886)
-#### [[업데이트 1] 블룸버그 뉴스 보도에 따르면, 베트남 에어(Vietnam Air)가 33억 달러에 보잉 항공기 19대를 리스하는 계약을 체결했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846885)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BA/total>
-#### [밴스, CEO들에게 “세계화 시대는 끝났다”고 말해](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846884)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846883)
-#### [세르비아 폭발 사고 사망자 수 13명으로 늘어, 정부 원인 규명 나서](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846882)
-#### [[속보 1] 우크라이나, 러시아의 공습으로 고통을 겪으면서도 전장에서 반격에 나서다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846881)
-#### [천연가스 파이프라인 긴급 공지: Southern Natural Gas의 최신 파이프라인 현황 (2026년 12월 13일)](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846880)
-#### [[속보] 베트남 항공, 33억 달러에 보잉 항공기 19대 리스 계약 체결 - 블룸버그 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846879)
-#### [블룸버그 뉴스에 따르면, 베트남 항공이 33억 달러에 보잉 항공기 19대를 리스하는 계약을 체결했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846878)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BA/total>
-#### [[속보] 이노스크립타 SE, 독립적인 조사 완료 발표… 고객을 위한 규정 준수 강화 및 기술 솔루션 확대 지속](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846877)
-#### [콩고 난민 캠프에서 발생한 무력 충돌로 국경없는의사회(MSF)의 활동이 차질을 빚고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846876)
-#### [윈비아, 루마니아 게임 사업부를 EMMA 캐피털에 1억 5천만 파운드 이상에 매각할 예정 - 스카이 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846875)
-#### [EU의 폰 데어 라이엔, 이스라엘의 아이젠코트에게 축하 전하며 “유럽은 관계 재설정에 준비되어 있다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846874)
-#### [보도에 따르면, ‘600만 달러의 사나이’ 주연 배우 리 메이저스가 향년 87세로 별세했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846873)
-#### [교황 레오, 뉴욕 대주교를 포함해 첫 추기경들을 임명할 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846872)
-#### [연준의 카슈카리, “AI 산업이 거품이라는 징후는 보이지 않는다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846871)
-#### [보도에 따르면, 드라마 ‘600만 달러의 사나이’ 주연 배우 리 메이저스가 향년 87세로 별세했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846870)
-#### [연준의 카슈카리, “AI 산업이 거품이라는 징후는 보이지 않는다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846869)
-#### [이스라엘의 신임 외무장관은 팔레스타인과의 관계가 “제로섬 게임”이 아니라고 말했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846868)
-#### [폭발로 세르비아 교외 지역이 폐허가 된 가운데, 충격에 휩싸인 생존자들이 재건에 나섰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846867)
-#### [액시오스(Axios) 보도에 따르면, 사우디 국방장관은 트럼프 대통령에게 이란과의 긴장 완화를 촉구할 예정이다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846866)
-#### [천연가스 파이프라인 긴급 공지: Southern Natural Gas의 정기 유지보수 작업 완료 (SEG 340)](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846865)
-#### [[속보] 노바티스의 펠라브레시브, 1차 치료용 골수섬유증 대상 3상 ‘매니페스트-2’ 연구에서 약 3년에 걸쳐 지속적인 임상적 효능 입증](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846864)
-#### [소비, 톨가 탕굴러를 CEO로 선임](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846863)
-#### [액시오스 보도에 따르면, 비자 CEO가 비즈니스 라운드테이블 의장으로 선출되었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846862)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/V/total>
-#### [[속보 1] 미국 무역대표부 대표, “베트남이 미국산 공산품 관세를 0%로 인하할 예정”이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846861)
-#### [[속보] SOBI, 톨가 탕굴러를 최고경영자(CEO)로 선임](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846860)
-#### [이란, 호르무즈 해협에서 유조선 5척이 해군 기뢰에 부딪혔다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846859)
-#### [알파인 스키 - 피네이로 브라텐, 슬라롬 우승으로 발 디제르 주말 ‘더블’ 달성](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846858)
-#### [기세가 꺾인 트럼프, 승리를 찾아 플로리다에서 열리는 G20 정상회의에 참석](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846857)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
-#### [이번 주 G20 정상회의에서 기대할 점](https://m.stock.naver.com/news/worldnews/view/fnGuide/2846856)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
+#### [취리히, 새로운 글로벌 전문 사업 부문 조직 개편에 따라 반틱을 CUO로 확정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848059)
+#### [[속보] 디즈니와 틱톡, 이번 주 후반부터 ‘디즈니+’에서 틱톡 서비스 개시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848058)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/DIS/total>
+#### [[속보] 파이네코뱅크, 19.24%의 MREL TREA 요건 준수 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848057)
+#### [노키아, 핀란드에서 205명 감원](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848056)
+#### [[속보] PMGC 홀딩스 산하 SVM 머시닝, 재사용형 우주선 부품 설계 및 제조를 위한 5년 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848070)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ELAB.O/total>
+#### [네타냐후, 이스라엘 신정부에 반대하는 시위 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848069)
+#### [단독-바클레이즈, 직원들의 반발에 따라 사무실 복귀 정책 재검토 중… 내부 메모에서 드러나](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848068)
+#### [트럼프, 연방준비제도(Fed)가 미국 경제 성장을 저해하고 있다고 비난](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848067)
+#### [거래자들이 주요 중앙은행들의 잇따른 결정을 지켜보는 가운데 달러화, 소폭 상승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848066)
+#### [[속보] 이머전 코퍼레이션, 2027 회계연도 2분기 실적 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848055)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/IMMR.O/total>
+#### [[속보] OneMedNet, 세계 유수의 바이오제약사로부터 수주 확보](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848065)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ONMD.O/total>
+#### [유럽의 산림 파괴 방지법은 무엇이며, 커피와 코코아 산업에 어떤 영향을 미칠까?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848064)
+#### [에클스톤, “호너는 페라리 감독직을 원할지 모르지만 제의받을 가능성은 낮다”고 말해](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848054)
+#### [[속보] 누벡티스 파마, PNH 환자를 대상으로 한 시프로코판의 48주 제3상 임상시험 결과 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848053)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVCT.O/total>
+#### [헝가리 의회, 마자르 정부의 첫 예산안 가결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848063)
+#### [매사추세츠주 최고법원, 칼시사가 예측 시장에서 스포츠 베팅을 허용하는 것을 금지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848062)
+#### [[속보] 라니 테라퓨틱스, 3,500만 달러 규모의 등록 직접 공모 완료](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848052)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/RANI.O/total>
+#### [[속보] 애틀랜티커스, 액시옴 뱅크 인수 합의 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848051)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ATLC.O/total>
+#### [[속보] 훌루테크, 나스닥으로부터 최저 매수 가격 요건 관련 통지서 수령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848061)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/HUHU.O/total>
+#### [온타리오주 브룩필드의 189 MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848060)
+#### [트랜살타 온타리오의 200MW 멜란크톤(아마란스) 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848050)
+#### [러시아의 마그니트(Magnit), 자회사 매각을 통해 스테이터스 캐피털(Status Capital)에 지분 29.7% 매각 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848049)
+#### [[속보] F/M 인베스트먼트, 8개 ETF를 텍사스 증권거래소로 이전할 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848048)
+#### [393의 1상 임상시험 초기 결과 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848047)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ARVN.O/total>
+#### [EU의 러시아에 대한 제22차 제재 조치에는 무엇이 포함되어 있나요?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848046)
+#### [[속보] XTEND AI Robotics, 러셀 3000 및 러셀 2000 지수에 편입](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848045)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/XTND.K/total>
+#### [[속보] SRX Global과 CER 1236, CERo Therapeutics 인수 완료](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848044)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SRXH.K/total>
+#### [[속보] 에어비앤비, 강화된 파티 방지 기술 출시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848043)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ABNB.O/total>
+#### [폴로니아 금리 0.13%p 하락.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848042)
+#### [정부 붕괴에 대한 우려가 커지면서 벨기에 국채 수익률이 급등했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848041)
+#### [[속보] 에이스 그린 홀딩스, 나스닥 상장 후 이사회 구성 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848040)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/AGXI.O/total>
+#### [미국 6개월 만기 국채에 대한 비경쟁 입찰](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848039)
+#### [미국 3개월 만기 국채에 대한 비경쟁 입찰](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848038)
+#### [[속보] USA Rare Earth, 6억 5천만 달러 규모의 2027년 자본 투자 계획 발표…자금 전액 확보 완료](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848037)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/USAR.O/total>
+#### [수십 년 동안 세르비아의 한 폭발물 공장을 주택들이 둘러싸고 있었다. 그러다 재앙이 닥쳤다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848036)
+#### [테크, 기존 정부 정보 기관 고객사로부터 약 51만 5천 달러 규모의 추가 수주 확보](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848035)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/MTEK.O/total>
+#### [[속보] FDA, 시스타 메디컬에 ‘획기적 의료기기’ 지위 부여](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848034)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ICU.O/total>
+#### [35 전투기 구매에 합의…록히드 마틴과 약 243억 달러 규모 계약 협상 착수 - 블룸버그 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848033)
+#### [[속보] Carparts.Com, 러셀 마이크로캡 지수에 편입](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848031)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/PRTS.O/total>
+#### [[속보] Aon, 자율주행차 통합 솔루션 출시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848030)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/AON/total>
+#### [[속보] 풀 스펙트럼 오퍼레이션즈, 공군 모델링 및 시뮬레이션 훈련 계약 1억 1천만 달러 수주](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848032)
+#### [[속보] 시비스타, 밀턴 파머스 은행 인수 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848029)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/CIVB.O/total>
+#### [[속보] 캡스톤, 비콘 뱅크의 신용 한도를 3년 연장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848028)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/CAPS.O/total>
+#### [[속보] 슈왑, 월간 주요 활동 현황 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848027)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SCHW.K/total>
+#### [[속보] 셀라스 라이프 사이언스(Sellas Life Sciences), 아자시티딘/베네토클락스와 병용 투여한 SLS009가 신규 진단된 TP53 돌연변이 급성 골수성 백혈병(AML) 환자에서 반응률을 2배 이상 높였다는 긍정적인 2상 예비 데이터를 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848026)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SLS.O/total>
+#### [[속보] ASML, 현재 진행 중인 자사주 매입 프로그램에 따른 거래 내역 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848025)
+#### [[속보] 엑사스케일(Exascale), 플럭션 AI(Fluxion AI)와 약 5,900만 달러 규모의 3년짜리 GPU 컴퓨팅 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848024)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/XLAB.O/total>
+#### [투-디바이스(Global Direct-To-Device)’ 및 첨단 MSS(위성 이동통신) 연결 위성군 구축을 위해 로켓 랩을 선정해 160대의 위성 섀시 제작을 의뢰](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848023)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/RKLB.O/total>
+#### [[속보] 타르친스키 사업부, 단백질 바이오정제소 투자에 대한 지원 결정 획득](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848022)
+#### [[속보] EIG, HRTG에 인수될 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848021)
+#### [[속보] 톤 스트래티지 컴퍼니, 러셀 2000® 지수에 편입](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848020)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/TONX.O/total>
+#### [다이아그노스틱스, 해외 합작 투자사들을 전략적 기술 생태계로 통합](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848019)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/CODX.O/total>
+#### [[속보] BTQ 테크놀로지스, 3,000만 달러 규모의 등록 직접 공모 가격 확정 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848018)
+#### [[속보] 넷박스, 리드 엣지 캐피털이 주도한 시리즈 C 투자에서 8,500만 달러 이상 유치](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848002)
+#### [[속보] T3 디펜스, 이스라엘 공군에 신속 배치형 이동식 항공기 정비 트레일러 납품](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848001)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/DFNS.O/total>
+#### [BMO, 셀라니즈(Celanese) 투자의견을 ‘아웃퍼폼’으로 상향 조정하고 목표주가 인상… 주가 상승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848017)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/CE/total>
+#### [[속보] 테레스트리얼 에너지, 러셀 2000 및 러셀 3000 지수에 편입](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848016)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/IMSR.O/total>
+#### [[속보] 아이다호 코퍼, 1,000만 달러 규모의 자사주 매입 프로그램 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848015)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COPR.K/total>
+#### [[속보] 정예 바이오테크놀로지 홀딩스, H5+H7 조류인플루엔자 백신 기술 이전 계약 체결…가금류 백신 포트폴리오 확대](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848000)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ZYBT.O/total>
+#### [독점 보도-데이터에 따르면 미국 우주·에너지·특허 기관들이 새로운 AI 해킹 물결에 휩싸였다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2848014)
