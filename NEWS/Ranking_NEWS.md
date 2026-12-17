@@ -1,6 +1,6 @@
-<head><meta charset="utf-8"><title>Vers : 20261217_1741 </title></head>
-<center>Vers : 20261217_1741 </center>
-<center>Vers : 20261218_0241 </center>
+<head><meta charset="utf-8"><title>Vers : 20261217_2149 </title></head>
+<center>Vers : 20261217_2149 </center>
+<center>Vers : 20261218_0649 </center>
 <br><br><br>
 #### [“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재](https://m.stock.naver.com/news/ranknews/view/009/0005779572)
 #### ["삼전닉스, 지금이 내년 고점, 회복 30년 걸릴 수도"…이주완의 잿빛 전망](https://m.stock.naver.com/news/ranknews/view/003/0014391230)
