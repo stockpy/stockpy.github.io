@@ -1,7 +1,26 @@
-<head><meta charset="utf-8"><title>Vers : 20261219_1932 </title></head>
-<center>Vers : 20261219_1932 </center>
-<center>Vers : 20261220_0432 </center>
+<head><meta charset="utf-8"><title>Vers : 20261219_2247 </title></head>
+<center>Vers : 20261219_2247 </center>
+<center>Vers : 20261220_0747 </center>
 <br><br><br>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856145)
+#### [EMSC에 따르면 터키 동부에서 규모 5.5의 지진이 발생했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856144)
+#### [나치가 대량 학살을 자행했던 우크라이나 바빈 야르의 벽화에 훼손자들이 페인트를 뿌렸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856143)
+#### [[속보 1] 2028년 대선 경쟁이 치열해지는 가운데, 밴스가 분열된 젊은 보수층을 향해 포퓰리즘적 메시지를 내세웠다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856142)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856141)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856140)
+#### [러시아의 포격으로 우크라이나 자포리자에서 2명 사망… 주지사 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856139)
+#### [트럼프는 중국의 개입 의혹을 조사하는 위원회가 더 오랫동안 활동하기를 원한다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856138)
+#### [[속보 1] 미군, 태평양에서 마약 밀수선 공격 당시 3명 생존했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856137)
+#### [천연가스 파이프라인 긴급 공지: 2026년 12월 20일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856136)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856135)
+#### [[업데이트 1] 소식통에 따르면, 브라질의 라이젠(Raizen)이 연료 유통 사업부 매각을 주관할 업체로 모엘리스(Moelis)와 씨티그룹(Citigroup)을 선정할 예정이라고 한다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856134)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/C/total>
+#### [엔브리지 온타리오의 182 MW 언더우드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856133)
+#### [뉴욕타임스(NYT) 보도에 따르면, 미국은 세르비아 공장 폭발 사건과 러시아 군정보국(GRU)을 연관 지었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856132)
+#### [소식통에 따르면 브라질의 라이젠(Raizen)이 연료 유통 사업부 매각을 위해 모엘리스(Moelis)와 씨티그룹(Citigroup)을 선정할 예정이라고 한다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856131)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/C/total>
+#### [멜라니아 트럼프, 엡스타인 관련 문서에 대해 공화당 의원을 ‘근거 없는 거짓말’로 비난](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856130)
+#### [천연가스 파이프라인 긴급 공지: Southern Natural Gas 업데이트 #1 ? 예정에 없던 설비 가동 중단 - SEG 440](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856129)
 #### [브라질의 메디나, 하와이 파이프라인에서 통산 4번째 세계 챔피언 등극](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856128)
 #### [파리에서 프랑스 경찰이 시위대를 향해 최루가스를 발사하고 돌진했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856127)
 #### [스위스 법원, 러시아의 세계 주니어 선수권 대회 장소 변경 또는 연기 요청 기각](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856126)
@@ -46,22 +65,3 @@
 #### [전쟁으로 고향을 떠나야 했던 우크라이나 여성, 가족과 함께하는 크리스마스를 꿈꾸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856068)
 #### [인도의 탄광 구조대원들이 막바지 단계에 접어들었습니다. 치명적인 가스가 도사리고 있습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856067)
 #### [베치콘 병원, 인프라코어, 7,000만 스위스 프랑 인수 제안을 유지하며 운영 지속을 위한 협약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856066)
-#### [이탈리아 람페두사 섬 인근 해역에서 이주자 시신 2구 추가 수습](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856065)
-#### [남부 특유의 매력과 날카로운 질문: 케네디 상원의원, 워싱턴의 주목을 한 몸에 받다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856064)
-#### [루치아나 사비냐노, 움직임 속에서 시를 발견하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856063)
-#### [단독-미국 상원, 트럼프 전 대통령이 어떻게 미국을 이란 전쟁으로 몰아넣었는지 조사할 예정이라고 한 고위 의원이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856062)
-#### [공화당이 중간선거에서 패배한 후, 밴스가 젊은 보수층을 대상으로 2028년 선거 메시지를 시험해 본다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856061)
-#### [이번 주 브레이킹뷰스: 관성의 옹호](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856060)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
-#### [리투아니아에서 담배 밀수용 풍선이 주차 중이던 라이언에어 여객기를 강타했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856059)
-#### [프랑스 각 도시들, 새로운 소요 사태가 크리스마스 쇼핑에 차질을 빚을 수 있다는 우려에 대비해 경계 태세를 강화하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856058)
-#### [[속보] 버크셔 해서웨이, 12월 16일부터 18일까지 델타항공 주식 약 382만 주를 주당 79.4~81.97달러에 매입 - SEC 제출 서류](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856057)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BRKa/total>
-#### [호주 소매업체 Kmart, Aldi, 사이버 공격 사실 공개](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856056)
-#### [중국, 달라이 라마와의 연관성 보도에 따라 ‘듄: 3부’ 시사회 및 사전 상영 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856055)
-#### [인도 법원, 소니아 간디의 유권자 등록 의혹과 관련해 경찰에 사건 등록을 지시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856054)
-#### [[속보 1] 프랑스 동부 사프란 공장에서 화재 발생… 현지 당국 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856053)
-#### [[속보] 독일 디엘 가문, TK 엘리베이터 사업 인수 경쟁에 합류 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856052)
-#### [채널 4, 약 7,000만 파운드 가치의 채널 4 벤처스 매각 협상 중 - 스카이 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856051)
-#### [프랑스 동부 사프란 공장에서 화재가 발생했다고 현지 당국이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856050)
-#### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856049)
