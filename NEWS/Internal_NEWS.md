@@ -1,7 +1,21 @@
-<head><meta charset="utf-8"><title>Vers : 20261220_0129 </title></head>
-<center>Vers : 20261220_0129 </center>
-<center>Vers : 20261220_1029 </center>
+<head><meta charset="utf-8"><title>Vers : 20261220_0739 </title></head>
+<center>Vers : 20261220_0739 </center>
+<center>Vers : 20261220_1639 </center>
 <br><br><br>
+#### [미국 상원, 연방거래위원회 위원으로 지명된 무파리지의 인준을 부결했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856169)
+#### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856168)
+#### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856167)
+#### [상원, 트럼프 대통령이 지명한 소비자금융보호국(CFPB) 국장 후보 존슨과 다른 지명자들을 인준했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856166)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COF/total>
+#### [말레이시아, 12월 1~20일 팜유 수출 9.7% 증가 - ITS](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856165)
+#### [온타리오주 브룩필드의 189 MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856164)
+#### [영국 국방부가 영국 AI 스타트업 ‘발라리안(Valarian)’과 손을 잡았다 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856163)
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856162)
+#### [주목할 요인 - 12월 20일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856159)
+#### [육군 잠수부들, 인도 탄광 구조 작업에 합류… 사고 발생 일주일 만에 생존자 발견 가능성은 희박](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856158)
+#### [카리브해에서 마약 운반선으로 의심되는 선박을 겨냥한 미국의 공습으로 4명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856157)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856154)
+#### [인도 탄광 참사로 민간 채굴 계약 및 안전 감사 재검토 촉발](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856153)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856152)
 #### [라디안, 다각화된 플랫폼 구축 추진 속에서 이니고 인수에서 이점을 기대하고 있다고 CEO가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856151)
 #### [라디안, 다각화된 플랫폼 구축 추진 속에서 이니고 인수에서 이점을 기대하고 있다고 CEO가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856150)
@@ -51,17 +65,3 @@
 #### [코스타리카, 마약 밀매 조직의 수배된 두목을 미국으로 인도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856099)
 #### [콜롬비아 의회, 수위 완화된 세제 개혁 법안 통과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856098)
 #### [이란, 강풍으로 인해 일요일까지 호르무즈 해협 통행 금지 - 국영 매체](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856097)
-#### [화물선 공격이 잇따르는 가운데 루마니아, 흑해 상공에서 드론 격추](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856096)
-#### [모리셔스, 미국 공군 기지 포함 차고스 문제 해결을 위한 로드맵 합의했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856095)
-#### [프랑스 각 도시, 새로운 소요 사태가 크리스마스 쇼핑에 차질을 빚을 수 있다는 우려에 대비해 경계 태세를 강화하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856094)
-#### [우크라이나, 러시아 남부 정유소를 타격했다고 밝힌 가운데 드론 공격으로 3명 부상](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856093)
-#### [콜롬비아 의회, 내용이 대폭 축소된 세제 개혁 법안 통과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856091)
-#### [키예프 당국, 우크라이나가 크라스노다르 지역의 러시아 일스키 정유소를 공격했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856090)
-#### [대만, 미국의 새로운 기술 블랙리스트에 포함된 기업들에 대한 조사 착수](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856089)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
-#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856088)
-#### [타스 통신 보도에 따르면, 러시아 군 병원에서 발생한 화재로 군인 7명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856084)
-#### [루마니아 대통령, 흑해 선박에 대한 드론 공격의 책임을 러시아에 돌렸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856083)
-#### [인도 탄광 사고 사망자 수가 50명으로 늘어났으며, 8명은 여전히 실종 상태다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856082)
-#### [악천후로 인해 월드컵 스피드 종목 경기 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856081)
-#### [리투아니아에서 주차 중이던 라이언에어 여객기에 담배 밀수용 풍선이 충돌](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856080)
