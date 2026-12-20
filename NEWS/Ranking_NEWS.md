@@ -1,6 +1,6 @@
-<head><meta charset="utf-8"><title>Vers : 20261220_1818 </title></head>
-<center>Vers : 20261220_1818 </center>
-<center>Vers : 20261221_0318 </center>
+<head><meta charset="utf-8"><title>Vers : 20261220_2146 </title></head>
+<center>Vers : 20261220_2146 </center>
+<center>Vers : 20261221_0646 </center>
 <br><br><br>
 #### [건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]](https://m.stock.naver.com/news/ranknews/view/015/0005367826)
 #### [“1000만원 벌고 2000만원 물렸는데 세금 내라고?”…한 푼도 안 낼 방법 있다는데](https://m.stock.naver.com/news/ranknews/view/011/0004694803)

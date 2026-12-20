@@ -1,7 +1,42 @@
-<head><meta charset="utf-8"><title>Vers : 20261220_1818 </title></head>
-<center>Vers : 20261220_1818 </center>
-<center>Vers : 20261221_0318 </center>
+<head><meta charset="utf-8"><title>Vers : 20261220_2146 </title></head>
+<center>Vers : 20261220_2146 </center>
+<center>Vers : 20261221_0646 </center>
 <br><br><br>
+#### [스페이스X, 발사대 결함으로 스타십 시험 비행 연기](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856272)
+#### [[속보] 스페이스X, “16차 비행 추진제 주입 과정에서 지상 측 추진제 시스템에서 누출이 발생했다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856271)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856270)
+#### [NZD/USD, 저점선 위에서 제자리걸음](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856269)
+#### [유로스타, 협력사 앱과 관련된 데이터 보안 사고 발생](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856268)
+#### [BUZZ-IMM: 유로 순 투기적 숏 포지션 증가, 엔화 롱 포지션 대폭 축소, 멕시코 페소 방향 전환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856267)
+#### [머스크, 스타십 발사 일정을 내일로 연기](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856266)
+#### [스페이스X, 발사대 문제로 스타십 시험 비행 연기](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856265)
+#### [[속보] 스페이스X, 지상 측 문제로 인해 오늘 예정된 스타십 16호 발사 시도를 중단한다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856261)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [AUD/USD, 당분간 저점에서 반등했으나 추가 하락 가능성에 주의해야 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856260)
+#### [유로스타, 협력사 앱과 관련된 데이터 보안 사고 발생](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856259)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856258)
+#### [유로스타, 12월 17일 유로스타 공급업체 앱과 관련된 데이터 보안 사고 발생 사실을 인지하고 있음](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856257)
+#### [[속보] 스페이스X, 스타십 16호 비행 시간을 중부 표준시(CT) 오후 3시 10분으로 예정 중이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856256)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [모닝스타, TV 부문 부진에도 나인 엔터테인먼트의 주가가 저평가됐다고 판단](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856255)
+#### [젤렌스키 대통령, 우크라이나가 2027년 예산을 위해 캐나다로부터 31억 5천만 달러를 확보했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856252)
+#### [12월 20일 일요일 오후 2시 40분(미국 동부 표준시) 로이터 미국 스포츠 중계 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856251)
+#### [엔비디아 관련 우려 속에서 미국 상원, 수출 통제 법안 통과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856250)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
+#### [텍사스주 민주당, 트럼프의 추방 체제를 물려받았다. 이를 통제할 수 있을까?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856249)
+#### [일부 미국의 젊은 보수층은 이민 문제에 대해 더 강경한 입장을 원하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856248)
+#### [프랑스의 아졸린, 온라인 괴롭힘으로 인해 첫 월드컵 시상대 등극 기회를 놓치다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856247)
+#### [‘듄스데이’ 박스오피스 경쟁, 할리우드 신기록 달성](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856246)
+#### [천연가스 파이프라인 중요 공지: 콜로라도 인터스테이트 가스 컴퍼니 운영 계획 보고서 2026년 12월 V4](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856245)
+#### [젤렌스키 대통령, “우크라이나가 2027년 예산을 위해 캐나다로부터 31억 5천만 달러를 확보했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856244)
+#### [BUZZ-재방송-호주 달러, 도망칠 곳 없어… 파운드화 구제 불가, USD/JPY 강세세력 승리](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856242)
+#### [알파벳, 유럽 매출 1,000억 달러 기록했음에도 아일랜드 이외 지역에서 EU에 3억 6,200만 달러의 세금을 납부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856241)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/GOOGL.O/total>
+#### [BUZZ-COMMENT-이번 주 전망-미국 PCE, 우에다 총재 연설이 휴일 일정을 주도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856240)
+#### [천연가스 파이프라인 긴급 공지: 콜로라도 인터스테이트 가스 컴퍼니(Colorado Interstate Gas Company)의 FMJ-5A 와트(Wat)에서 체이(Chey) 구간 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856239)
+#### [엔비디아, 이스라엘 셰바 의료센터와 공동 연구 센터 설립에 협력할 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856238)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
 #### [미국 상원, 의원과 보좌진 간의 성관계 금지](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856236)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856235)
 #### [영화 ‘듄스데이’ 흥행 경쟁, 할리우드 신기록 수립](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856234)
@@ -35,35 +70,3 @@
 #### [[속보] 오픈AI, 미래에 대한 의구심 고조되며 대출 기관들로부터 더 엄격한 요구에 직면 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856191)
 #### [일부 젊은 보수층에게는 트럼프의 이민 단속 조치가 아직 미흡하다고 여겨진다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856190)
 #### [텍사스주 민주당은 트럼프의 추방 체제를 물려받았다. 과연 이를 통제할 수 있을까?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856189)
-#### [[속보] Aeffe SpA, 법원이 위기 대응 최종 규정 신청 기한을 2027년 2월 8일까지 연장했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856188)
-#### [[업데이트 1] 총 수입량은 감소했음에도 중국, 러시아산 구리 정광 수입량 확대](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856187)
-#### [에어 인디아, 안전에 중대한 영향을 미치는 항공기 부품 도난 사건과 관련해 직원을 상대로 경찰에 고소장 제출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856186)
-#### [인도·파키스탄, 국경 총격 사건으로 외교관 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856185)
-#### [페닐캡사이신 승인을 위해 프리믹스 제형에 대한 분석 방법을 EU에 제출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856184)
-#### [인도 탄광 구조 작업이 막바지에 접어들면서 유가족들은 최악의 상황에 대비하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856183)
-#### [중국, 2023년 이후 처음으로 미국으로 갈륨 수출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856182)
-#### [프랑스 검찰, 크레디 뮈튀엘 아르케아 사이버 해킹 피해액을 2억 2천만 유로로 추산했다고 ‘레 에코’가 보도했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856181)
-#### [미국 상원, 국방 정책 법안 저지…FISA 연장안 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856180)
-#### [인도, 국경 사건과 관련해 파키스탄 외교관 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856179)
-#### [젤렌스키 대통령, “러시아의 자포리자 공습으로 4명 사망, 65명 부상”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856178)
-#### [총 수입량은 감소했음에도 중국은 러시아산 구리 정광 수입을 늘리고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856177)
-#### [미국 상원, 국방 정책 법안 저지… FISA 연장안 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856176)
-#### [이란 의회, 하미드 보바르드를 석유부 장관으로 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856175)
-#### [수요 부진으로 중국, 11월 브라질산 대두 수입량 감소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856174)
-#### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856173)
-#### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856172)
-#### [[속보] 상하이 국제공항, 푸동 공항 11월 여객 수송량 전년 동기 대비 0.9% 증가](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856171)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600009.SS/total>
-#### [[속보] 상하이 푸타이라이 신에너지 테크, 프로젝트에 투자 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856170)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/603659.SS/total>
-#### [미국 상원, 연방거래위원회 위원으로 지명된 무파리지의 인준을 부결했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856169)
-#### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856168)
-#### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856167)
-#### [상원, 트럼프 대통령이 지명한 소비자금융보호국(CFPB) 국장 후보 존슨과 다른 지명자들을 인준했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856166)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COF/total>
-#### [말레이시아, 12월 1~20일 팜유 수출 9.7% 증가 - ITS](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856165)
-#### [온타리오주 브룩필드의 189 MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856164)
-#### [영국 국방부가 영국 AI 스타트업 ‘발라리안(Valarian)’과 손을 잡았다 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856163)
-#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856162)
-#### [주목할 요인 - 12월 20일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856159)
-#### [육군 잠수부들, 인도 탄광 구조 작업에 합류… 사고 발생 일주일 만에 생존자 발견 가능성은 희박](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856158)
