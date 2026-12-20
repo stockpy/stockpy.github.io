@@ -1,7 +1,12 @@
-<head><meta charset="utf-8"><title>Vers : 20261219_2247 </title></head>
-<center>Vers : 20261219_2247 </center>
-<center>Vers : 20261220_0747 </center>
+<head><meta charset="utf-8"><title>Vers : 20261220_0129 </title></head>
+<center>Vers : 20261220_0129 </center>
+<center>Vers : 20261220_1029 </center>
 <br><br><br>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856152)
+#### [라디안, 다각화된 플랫폼 구축 추진 속에서 이니고 인수에서 이점을 기대하고 있다고 CEO가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856151)
+#### [라디안, 다각화된 플랫폼 구축 추진 속에서 이니고 인수에서 이점을 기대하고 있다고 CEO가 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856150)
+#### [서핑 - 픽럼, 2년 연속 세계 챔피언 등극… 메디나, 통산 4번째 우승](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856149)
+#### [영국의 윌리엄 왕자가 2027년 ‘어스샷 상’을 들고 호주를 방문한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856148)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856145)
 #### [EMSC에 따르면 터키 동부에서 규모 5.5의 지진이 발생했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856144)
 #### [나치가 대량 학살을 자행했던 우크라이나 바빈 야르의 벽화에 훼손자들이 페인트를 뿌렸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856143)
@@ -60,8 +65,3 @@
 #### [인도 탄광 사고 사망자 수가 50명으로 늘어났으며, 8명은 여전히 실종 상태다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856082)
 #### [악천후로 인해 월드컵 스피드 종목 경기 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856081)
 #### [리투아니아에서 주차 중이던 라이언에어 여객기에 담배 밀수용 풍선이 충돌](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856080)
-#### [이탈리아 람페두사 섬 인근 해역에서 이주자 시신 3구 추가 수습](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856079)
-#### [급성장하는 데킬라 산업으로 인해 멕시코 수로가 쓰레기로 뒤덮였다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856069)
-#### [전쟁으로 고향을 떠나야 했던 우크라이나 여성, 가족과 함께하는 크리스마스를 꿈꾸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856068)
-#### [인도의 탄광 구조대원들이 막바지 단계에 접어들었습니다. 치명적인 가스가 도사리고 있습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856067)
-#### [베치콘 병원, 인프라코어, 7,000만 스위스 프랑 인수 제안을 유지하며 운영 지속을 위한 협약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856066)
