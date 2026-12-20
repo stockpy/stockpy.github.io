@@ -1,7 +1,41 @@
-<head><meta charset="utf-8"><title>Vers : 20261220_0739 </title></head>
-<center>Vers : 20261220_0739 </center>
-<center>Vers : 20261220_1639 </center>
+<head><meta charset="utf-8"><title>Vers : 20261220_1406 </title></head>
+<center>Vers : 20261220_1406 </center>
+<center>Vers : 20261220_2306 </center>
 <br><br><br>
+#### [미국 상원 공화당, 트럼프 대통령의 항소법원 지명자 인준으로 판사 인준 경쟁 마무리](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856201)
+#### [우크라이나는 크림 반도를 잇는 다리에 대한 새로운 공습으로 교통이 완전히 마비되었다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856200)
+#### [트럼프, 선거 사기 및 외국 개입 관련 보고서가 기한 내에 제출되었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856199)
+#### [인도 폭발 사고로 사망자 수가 늘어나는 가운데 광산 경영진들 구속](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856198)
+#### [[업데이트 1] FT 보도에 따르면, 오픈AI가 대출 기관들로부터 더 엄격한 요구를 받고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856197)
+#### [교황, 우크라이나의 크리스마스 휴전을 환영하며 “정의롭고 지속적인 평화”를 촉구](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856196)
+#### [엔길, 아프리카 인프라 프로젝트 추진을 위해 세계은행 산하 IFC와 협력](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856195)
+#### [프랑스 검찰, 크레디트 뮤튀엘 아르케아 사이버 해킹 사건 피해액 2억 2천만 유로 추산치는 최종 수치가 아니라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856194)
+#### [파이낸셜타임스(FT) 보도에 따르면, 오픈AI가 대출 기관들로부터 더욱 엄격한 요구를 받고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856193)
+#### [[속보] 페리온, 애플과의 합병 관련 향후 계획 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856192)
+#### [[속보] 오픈AI, 미래에 대한 의구심 고조되며 대출 기관들로부터 더 엄격한 요구에 직면 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856191)
+#### [일부 젊은 보수층에게는 트럼프의 이민 단속 조치가 아직 미흡하다고 여겨진다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856190)
+#### [텍사스주 민주당은 트럼프의 추방 체제를 물려받았다. 과연 이를 통제할 수 있을까?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856189)
+#### [[속보] Aeffe SpA, 법원이 위기 대응 최종 규정 신청 기한을 2027년 2월 8일까지 연장했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856188)
+#### [[업데이트 1] 총 수입량은 감소했음에도 중국, 러시아산 구리 정광 수입량 확대](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856187)
+#### [에어 인디아, 안전에 중대한 영향을 미치는 항공기 부품 도난 사건과 관련해 직원을 상대로 경찰에 고소장 제출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856186)
+#### [인도·파키스탄, 국경 총격 사건으로 외교관 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856185)
+#### [페닐캡사이신 승인을 위해 프리믹스 제형에 대한 분석 방법을 EU에 제출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856184)
+#### [인도 탄광 구조 작업이 막바지에 접어들면서 유가족들은 최악의 상황에 대비하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856183)
+#### [중국, 2023년 이후 처음으로 미국으로 갈륨 수출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856182)
+#### [프랑스 검찰, 크레디 뮈튀엘 아르케아 사이버 해킹 피해액을 2억 2천만 유로로 추산했다고 ‘레 에코’가 보도했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856181)
+#### [미국 상원, 국방 정책 법안 저지…FISA 연장안 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856180)
+#### [인도, 국경 사건과 관련해 파키스탄 외교관 소환](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856179)
+#### [젤렌스키 대통령, “러시아의 자포리자 공습으로 4명 사망, 65명 부상”](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856178)
+#### [총 수입량은 감소했음에도 중국은 러시아산 구리 정광 수입을 늘리고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856177)
+#### [미국 상원, 국방 정책 법안 저지… FISA 연장안 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856176)
+#### [이란 의회, 하미드 보바르드를 석유부 장관으로 승인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856175)
+#### [수요 부진으로 중국, 11월 브라질산 대두 수입량 감소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856174)
+#### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856173)
+#### [온타리오주 브룩필드의 189MW 프린스 풍력 발전소, 가동 재개 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856172)
+#### [[속보] 상하이 국제공항, 푸동 공항 11월 여객 수송량 전년 동기 대비 0.9% 증가](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856171)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600009.SS/total>
+#### [[속보] 상하이 푸타이라이 신에너지 테크, 프로젝트에 투자 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856170)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/603659.SS/total>
 #### [미국 상원, 연방거래위원회 위원으로 지명된 무파리지의 인준을 부결했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856169)
 #### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856168)
 #### [미국 상원, 대학 스포츠 개혁안을 트럼프 대통령에게 송부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856167)
@@ -31,6 +65,10 @@
 #### [트럼프는 중국의 개입 의혹을 조사하는 위원회가 더 오랫동안 활동하기를 원한다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856138)
 #### [[속보 1] 미군, 태평양에서 마약 밀수선 공격 당시 3명 생존했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856137)
 #### [천연가스 파이프라인 긴급 공지: 2026년 12월 20일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856136)
+<head><meta charset="utf-8"><title>Vers : 20261220_1406 </title></head>
+<center>Vers : 20261220_1406 </center>
+<center>Vers : 20261220_2306 </center>
+<br><br><br>
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856135)
 #### [[업데이트 1] 소식통에 따르면, 브라질의 라이젠(Raizen)이 연료 유통 사업부 매각을 주관할 업체로 모엘리스(Moelis)와 씨티그룹(Citigroup)을 선정할 예정이라고 한다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856134)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/C/total>
@@ -65,3 +103,34 @@
 #### [코스타리카, 마약 밀매 조직의 수배된 두목을 미국으로 인도](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856099)
 #### [콜롬비아 의회, 수위 완화된 세제 개혁 법안 통과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856098)
 #### [이란, 강풍으로 인해 일요일까지 호르무즈 해협 통행 금지 - 국영 매체](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856097)
+#### [화물선 공격이 잇따르는 가운데 루마니아, 흑해 상공에서 드론 격추](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856096)
+#### [모리셔스, 미국 공군 기지 포함 차고스 문제 해결을 위한 로드맵 합의했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856095)
+#### [프랑스 각 도시, 새로운 소요 사태가 크리스마스 쇼핑에 차질을 빚을 수 있다는 우려에 대비해 경계 태세를 강화하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856094)
+#### [우크라이나, 러시아 남부 정유소를 타격했다고 밝힌 가운데 드론 공격으로 3명 부상](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856093)
+#### [콜롬비아 의회, 내용이 대폭 축소된 세제 개혁 법안 통과](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856091)
+#### [키예프 당국, 우크라이나가 크라스노다르 지역의 러시아 일스키 정유소를 공격했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856090)
+#### [대만, 미국의 새로운 기술 블랙리스트에 포함된 기업들에 대한 조사 착수](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856089)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/NVDA.O/total>
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856088)
+#### [타스 통신 보도에 따르면, 러시아 군 병원에서 발생한 화재로 군인 7명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856084)
+#### [루마니아 대통령, 흑해 선박에 대한 드론 공격의 책임을 러시아에 돌렸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856083)
+#### [인도 탄광 사고 사망자 수가 50명으로 늘어났으며, 8명은 여전히 실종 상태다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856082)
+#### [악천후로 인해 월드컵 스피드 종목 경기 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856081)
+#### [리투아니아에서 주차 중이던 라이언에어 여객기에 담배 밀수용 풍선이 충돌](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856080)
+#### [이탈리아 람페두사 섬 인근 해역에서 이주자 시신 3구 추가 수습](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856079)
+#### [급성장하는 데킬라 산업으로 인해 멕시코 수로가 쓰레기로 뒤덮였다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856069)
+#### [전쟁으로 고향을 떠나야 했던 우크라이나 여성, 가족과 함께하는 크리스마스를 꿈꾸다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856068)
+#### [인도의 탄광 구조대원들이 막바지 단계에 접어들었습니다. 치명적인 가스가 도사리고 있습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856067)
+#### [베치콘 병원, 인프라코어, 7,000만 스위스 프랑 인수 제안을 유지하며 운영 지속을 위한 협약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856066)
+#### [이탈리아 람페두사 섬 인근 해역에서 이주자 시신 2구 추가 수습](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856065)
+#### [남부 특유의 매력과 날카로운 질문: 케네디 상원의원, 워싱턴의 주목을 한 몸에 받다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856064)
+#### [루치아나 사비냐노, 움직임 속에서 시를 발견하다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856063)
+#### [단독-미국 상원, 트럼프 전 대통령이 어떻게 미국을 이란 전쟁으로 몰아넣었는지 조사할 예정이라고 한 고위 의원이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856062)
+#### [공화당이 중간선거에서 패배한 후, 밴스가 젊은 보수층을 대상으로 2028년 선거 메시지를 시험해 본다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856061)
+#### [이번 주 브레이킹뷰스: 관성의 옹호](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856060)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/ANT.O/total>
+#### [리투아니아에서 담배 밀수용 풍선이 주차 중이던 라이언에어 여객기를 강타했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856059)
+#### [프랑스 각 도시들, 새로운 소요 사태가 크리스마스 쇼핑에 차질을 빚을 수 있다는 우려에 대비해 경계 태세를 강화하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856058)
+#### [[속보] 버크셔 해서웨이, 12월 16일부터 18일까지 델타항공 주식 약 382만 주를 주당 79.4~81.97달러에 매입 - SEC 제출 서류](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856057)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/BRKa/total>
+#### [호주 소매업체 Kmart, Aldi, 사이버 공격 사실 공개](https://m.stock.naver.com/news/worldnews/view/fnGuide/2856056)
