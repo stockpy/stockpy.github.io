@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>자산현황 대시보드 (이트 · 미래 · 연금) - 2026-12-22 기준</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #131c2e;
+      --surface-2: #1a263d;
+      --border: #24324a;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --profit: #f87171;
+      --loss: #60a5fa;
+      --accent: #38bdf8;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      --grid: #1e293b;
+      --svg-bg: #0f172a;
+    }
+
+    [data-theme="light"] {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --profit: #dc2626;
+      --loss: #2563eb;
+      --accent: #0284c7;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --grid: #e2e8f0;
+      --svg-bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+      transition: background-color 0.25s, color 0.25s;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .title-group h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .title-group p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .theme-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: all 0.2s;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .kpi-card {
+      margin-bottom: 0;
+      padding: 18px 20px;
+    }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .loss { color: var(--loss); }
+    .profit { color: var(--profit); }
+
+    .section-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .section-badge {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .svg-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .summary-badges {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .acc-badge {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .acc-badge-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .acc-badge-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .acc-badge-pct {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .acc-badge-val {
+      font-weight: 700;
+      font-size: 1rem;
+      text-align: right;
+    }
+
+    .legend-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .accounts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .account-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .account-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .account-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .account-total {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .holdings-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .holding-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .holding-name {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .holding-metrics {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .holding-val {
+      font-weight: 700;
+    }
+
+    .holding-sub {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .history-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    @media (max-width: 960px) {
+      .overview-grid { grid-template-columns: 1fr; }
+      .accounts-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .title-group h1 { font-size: 1.25rem; }
+      body { padding: 14px 12px 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>자산현황 대시보드 (이트 · 미래 · 연금)</h1>
+        <p>기준일: 2026-12-22 · 외부 라이브러리 없는 독립 실행형</p>
+      </div>
+      <button id="themeToggle" class="theme-btn" type="button">라이트 모드로 전환</button>
+    </header>
+
+    <!-- 상단 KPI -->
+    <section class="kpi-grid">
+      <div class="card kpi-card">
+        <div class="kpi-label">총 평가자산</div>
+        <div class="kpi-value">약 1.83억 원</div>
+        <div class="kpi-sub">18,256만원</div>
+      </div>
+      <div class="card kpi-card">
+        <div class="kpi-label">총 투입자산</div>
+        <div class="kpi-value">약 2.22억 원</div>
+        <div class="kpi-sub">22,243만원</div>
+      </div>
+      <div class="card kpi-card">
+        <div class="kpi-label">총 평가손익 (수익률)</div>
+        <div class="kpi-value loss">-3,988만원</div>
+        <div class="kpi-sub loss">-17.93%</div>
+      </div>
+    </section>
+
+    <!-- 1. 전체 계좌 자산 비중 (정적 인라인 SVG 이중 도넛) -->
+    <section class="card">
+      <div class="section-title">
+        <span>1. 전체 계좌 자산 비중</span>
+        <span class="section-badge">안쪽: 평가자산(1.83억) · 바깥쪽: 투입자산(2.22억)</span>
+      </div>
+      <div class="overview-grid">
+        <div class="svg-wrap">
+          <svg viewBox="0 0 360 320" width="360" height="320" role="img" aria-label="전체 계좌 이중 도넛 차트">
+            <!-- 바깥 링: 실제 투입자산 (반지름 108, 두께 34 -> r=91~125) 둘레 = 678.58 -->
+            <!-- 이트 37.4% = 253.79, 미래 22.4% = 152.00, 연금 40.2% = 272.79 -->
+            <g transform="rotate(-90 180 160)">
+              <circle cx="180" cy="160" r="108" fill="none" stroke="#3b82f6" stroke-width="34"
+                      stroke-dasharray="253.79 678.58" stroke-dashoffset="0"/>
+              <circle cx="180" cy="160" r="108" fill="none" stroke="#10b981" stroke-width="34"
+                      stroke-dasharray="152.00 678.58" stroke-dashoffset="-253.79"/>
+              <circle cx="180" cy="160" r="108" fill="none" stroke="#f59e0b" stroke-width="34"
+                      stroke-dasharray="272.79 678.58" stroke-dashoffset="-405.79"/>
+            </g>
+            <!-- 안쪽 링: 현재 평가자산 (반지름 74, 두께 34 -> r=57~91) 밀착 배치! 둘레 = 464.96 -->
+            <!-- 이트 29.3% = 136.23, 미래 25.7% = 119.49, 연금 45.0% = 209.23 -->
+            <g transform="rotate(-90 180 160)">
+              <circle cx="180" cy="160" r="74" fill="none" stroke="#93c5fd" stroke-width="34"
+                      stroke-dasharray="136.23 464.96" stroke-dashoffset="0"/>
+              <circle cx="180" cy="160" r="74" fill="none" stroke="#6ee7b7" stroke-width="34"
+                      stroke-dasharray="119.49 464.96" stroke-dashoffset="-136.23"/>
+              <circle cx="180" cy="160" r="74" fill="none" stroke="#fcd34d" stroke-width="34"
+                      stroke-dasharray="209.23 464.96" stroke-dashoffset="-255.72"/>
+            </g>
+            <!-- 중앙 원형 배지 -->
+            <circle cx="180" cy="160" r="56" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+            <text x="180" y="151" text-anchor="middle" fill="var(--text-muted)" font-size="11" font-weight="600">평가자산</text>
+            <text x="180" y="170" text-anchor="middle" fill="var(--text)" font-size="16" font-weight="700">1.83억원</text>
+            <text x="180" y="186" text-anchor="middle" fill="var(--text-muted)" font-size="10">투입 2.22억</text>
+
+            <!-- 바깥쪽/안쪽 간단 라벨 -->
+            <text x="278" y="118" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">이트 37.4%</text>
+            <text x="220" y="262" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">미래 22.4%</text>
+            <text x="74" y="130" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="700">연금 40.2%</text>
+          </svg>
+        </div>
+        <div class="summary-badges">
+          <div class="acc-badge">
+            <div class="acc-badge-left">
+              <span class="dot" style="background:#3b82f6;"></span>
+              <div>
+                <div class="acc-badge-name">이트 (100-11-702835)</div>
+                <div class="acc-badge-pct">평가 비중 29.3% · 투입 37.4%</div>
+              </div>
+            </div>
+            <div class="acc-badge-val">5,341만원</div>
+          </div>
+          <div class="acc-badge">
+            <div class="acc-badge-left">
+              <span class="dot" style="background:#10b981;"></span>
+              <div>
+                <div class="acc-badge-name">미래 (013-99-008114)</div>
+                <div class="acc-badge-pct">평가 비중 25.7% · 투입 22.4%</div>
+              </div>
+            </div>
+            <div class="acc-badge-val">4,694만원</div>
+          </div>
+          <div class="acc-badge">
+            <div class="acc-badge-left">
+              <span class="dot" style="background:#f59e0b;"></span>
+              <div>
+                <div class="acc-badge-name">연금 (209-02-428637)</div>
+                <div class="acc-badge-pct">평가 비중 45.0% · 투입 40.2%</div>
+              </div>
+            </div>
+            <div class="acc-badge-val">8,220만원</div>
+          </div>
+          <div class="legend-note">
+            <span>● 진한 색(바깥 원): 투입자산</span>
+            <span>● 밝은 색(안쪽 원): 평가자산</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 날짜별 전체 평가액 추이 (정적 인라인 SVG 선형 차트) -->
+    <section class="card">
+      <div class="section-title">
+        <span>2. 날짜별 전체 평가액 추이 (히스토리)</span>
+        <span class="section-badge">날짜 누적 시 클릭 전환 지원</span>
+      </div>
+      <div class="svg-wrap">
+        <svg viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="날짜별 전체 평가액 추이">
+          <!-- 그리드 -->
+          <line x1="65" y1="30" x2="720" y2="30" stroke="var(--grid)" stroke-dasharray="4 4"/>
+          <line x1="65" y1="80" x2="720" y2="80" stroke="var(--grid)" stroke-dasharray="4 4"/>
+          <line x1="65" y1="130" x2="720" y2="130" stroke="var(--grid)" stroke-dasharray="4 4"/>
+          <line x1="65" y1="180" x2="720" y2="180" stroke="var(--border)" stroke-width="1"/>
+
+          <!-- Y축 라벨 -->
+          <text x="56" y="34" text-anchor="end" fill="var(--text-muted)" font-size="11">2.0억</text>
+          <text x="56" y="84" text-anchor="end" fill="var(--text-muted)" font-size="11">1.5억</text>
+          <text x="56" y="134" text-anchor="end" fill="var(--text-muted)" font-size="11">1.0억</text>
+          <text x="56" y="184" text-anchor="end" fill="var(--text-muted)" font-size="11">0.5억</text>
+
+          <!-- 기준선 (현재 데이터 1건: 2026-12-22) -->
+          <line x1="160" y1="20" x2="160" y2="180" stroke="var(--accent)" stroke-dasharray="3 3" opacity="0.6"/>
+
+          <!-- 데이터 포인트: 전체 합계 1.83억 (y≈47) -->
+          <circle cx="160" cy="47" r="6" fill="#38bdf8" stroke="var(--surface)" stroke-width="2"/>
+          <text x="176" y="51" fill="#38bdf8" font-size="12" font-weight="700">전체 합계 1.83억</text>
+
+          <!-- 연금 8,220만원 (y≈148) -->
+          <circle cx="160" cy="148" r="5" fill="#f59e0b" stroke="var(--surface)" stroke-width="2"/>
+          <text x="176" y="152" fill="#f59e0b" font-size="11" font-weight="600">연금 8,220만원</text>
+
+          <!-- 이트 5,341만원 (y≈176) -->
+          <circle cx="160" cy="176" r="5" fill="#3b82f6" stroke="var(--surface)" stroke-width="2"/>
+          <text x="176" y="175" fill="#3b82f6" font-size="11" font-weight="600">이트 5,341만원</text>
+
+          <!-- 미래 4,694만원 (y≈183) -->
+          <circle cx="160" cy="183" r="5" fill="#10b981" stroke="var(--surface)" stroke-width="2"/>
+          <text x="305" y="175" fill="#10b981" font-size="11" font-weight="600">미래 4,694만원</text>
+
+          <!-- X축 날짜 -->
+          <text x="160" y="204" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="700">2026-12-22</text>
+          <text x="310" y="204" text-anchor="middle" fill="var(--text-muted)" font-size="10">(추후 누적)</text>
+          <text x="460" y="204" text-anchor="middle" fill="var(--text-muted)" font-size="10">(추후 누적)</text>
+          <text x="610" y="204" text-anchor="middle" fill="var(--text-muted)" font-size="10">(추후 누적)</text>
+        </svg>
+      </div>
+      <div>
+        <span class="history-btn">● 2026-12-22 (선택됨)</span>
+      </div>
+    </section>
+
+    <!-- 3. 계좌별 세부 종목 분석 ('기타' 제외, 전 종목 표시, 정적 인라인 SVG) -->
+    <section class="card">
+      <div class="section-title">
+        <span>3. 계좌별 세부 종목 분석</span>
+        <span class="section-badge">기타 묶음 없음 · 평가액(만원) · 비중 · 손익 · 수익률</span>
+      </div>
+
+      <div class="accounts-grid">
+        <!-- 이트 계좌 -->
+        <div class="account-card">
+          <div class="account-head">
+            <div class="account-title">이트 계좌</div>
+            <div class="account-total">5,341만원</div>
+          </div>
+          <div class="svg-wrap">
+            <svg viewBox="0 0 180 180" width="160" height="160" role="img" aria-label="이트 계좌 도넛 차트">
+              <!-- 둘레 r=60 => 376.99 -->
+              <g transform="rotate(-90 90 90)">
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#3b82f6" stroke-width="26" stroke-dasharray="14.9 376.99" stroke-dashoffset="0"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#60a5fa" stroke-width="26" stroke-dasharray="58.1 376.99" stroke-dashoffset="-14.9"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#93c5fd" stroke-width="26" stroke-dasharray="40.3 376.99" stroke-dashoffset="-73.0"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#2563eb" stroke-width="26" stroke-dasharray="42.2 376.99" stroke-dashoffset="-113.3"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#1d4ed8" stroke-width="26" stroke-dasharray="39.2 376.99" stroke-dashoffset="-155.5"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#38bdf8" stroke-width="26" stroke-dasharray="182.3 376.99" stroke-dashoffset="-194.7"/>
+              </g>
+              <text x="90" y="87" text-anchor="middle" fill="var(--text-muted)" font-size="10">총 6종목</text>
+              <text x="90" y="103" text-anchor="middle" fill="var(--text)" font-size="12" font-weight="700">5,341만원</text>
+            </svg>
+          </div>
+          <div class="holdings-list">
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#38bdf8;width:8px;height:8px;"></span>CMA RP / 예수금</div>
+              <div class="holding-metrics">
+                <div class="holding-val">2,583만원 <span class="holding-sub">(48.4%)</span></div>
+                <div class="holding-sub">0만원 (0.0%)</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#60a5fa;width:8px;height:8px;"></span>삼성전자</div>
+              <div class="holding-metrics">
+                <div class="holding-val">823만원 <span class="holding-sub">(15.4%)</span></div>
+                <div class="holding-sub loss">변동성 보유</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#2563eb;width:8px;height:8px;"></span>TIGER SK하이닉스 등</div>
+              <div class="holding-metrics">
+                <div class="holding-val">598만원 <span class="holding-sub">(11.2%)</span></div>
+                <div class="holding-sub loss">레버리지 포함</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#93c5fd;width:8px;height:8px;"></span>삼성전자우 / 기타주</div>
+              <div class="holding-metrics">
+                <div class="holding-val">571만원 <span class="holding-sub">(10.7%)</span></div>
+                <div class="holding-sub loss">보유중</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#1d4ed8;width:8px;height:8px;"></span>TIGER 삼성전자레버리지</div>
+              <div class="holding-metrics">
+                <div class="holding-val">555만원 <span class="holding-sub">(10.4%)</span></div>
+                <div class="holding-sub loss">레버리지</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#3b82f6;width:8px;height:8px;"></span>기타 소액/예수금</div>
+              <div class="holding-metrics">
+                <div class="holding-val">211만원 <span class="holding-sub">(3.9%)</span></div>
+                <div class="holding-sub">0만원 (0.0%)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 미래 계좌 -->
+        <div class="account-card">
+          <div class="account-head">
+            <div class="account-title">미래 계좌</div>
+            <div class="account-total">4,694만원</div>
+          </div>
+          <div class="svg-wrap">
+            <svg viewBox="0 0 180 180" width="160" height="160" role="img" aria-label="미래 계좌 도넛 차트">
+              <g transform="rotate(-90 90 90)">
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#10b981" stroke-width="26" stroke-dasharray="176.8 376.99" stroke-dashoffset="0"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#34d399" stroke-width="26" stroke-dasharray="137.3 376.99" stroke-dashoffset="-176.8"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#6ee7b7" stroke-width="26" stroke-dasharray="25.2 376.99" stroke-dashoffset="-314.1"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#059669" stroke-width="26" stroke-dasharray="18.8 376.99" stroke-dashoffset="-339.3"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#047857" stroke-width="26" stroke-dasharray="18.8 376.99" stroke-dashoffset="-358.1"/>
+              </g>
+              <text x="90" y="87" text-anchor="middle" fill="var(--text-muted)" font-size="10">총 5종목</text>
+              <text x="90" y="103" text-anchor="middle" fill="var(--text)" font-size="12" font-weight="700">4,694만원</text>
+            </svg>
+          </div>
+          <div class="holdings-list">
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#10b981;width:8px;height:8px;"></span>CMA RP</div>
+              <div class="holding-metrics">
+                <div class="holding-val">2,200만원 <span class="holding-sub">(46.9%)</span></div>
+                <div class="holding-sub">현금성</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#34d399;width:8px;height:8px;"></span>TIGER CD1년금리</div>
+              <div class="holding-metrics">
+                <div class="holding-val">1,710만원 <span class="holding-sub">(36.4%)</span></div>
+                <div class="holding-sub">금리형</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#6ee7b7;width:8px;height:8px;"></span>삼성전자</div>
+              <div class="holding-metrics">
+                <div class="holding-val">314만원 <span class="holding-sub">(6.7%)</span></div>
+                <div class="holding-sub">보유중</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#059669;width:8px;height:8px;"></span>ACE 테슬라</div>
+              <div class="holding-metrics">
+                <div class="holding-val">235만원 <span class="holding-sub">(5.0%)</span></div>
+                <div class="holding-sub">보유중</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#047857;width:8px;height:8px;"></span>TIGER 미국배당</div>
+              <div class="holding-metrics">
+                <div class="holding-val">235만원 <span class="holding-sub">(5.0%)</span></div>
+                <div class="holding-sub">보유중</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 연금 계좌 -->
+        <div class="account-card">
+          <div class="account-head">
+            <div class="account-title">연금 계좌</div>
+            <div class="account-total">8,220만원</div>
+          </div>
+          <div class="svg-wrap">
+            <svg viewBox="0 0 180 180" width="160" height="160" role="img" aria-label="연금 계좌 도넛 차트">
+              <g transform="rotate(-90 90 90)">
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#f59e0b" stroke-width="26" stroke-dasharray="95.4 376.99" stroke-dashoffset="0"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#fbbf24" stroke-width="26" stroke-dasharray="61.8 376.99" stroke-dashoffset="-95.4"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#fcd34d" stroke-width="26" stroke-dasharray="60.7 376.99" stroke-dashoffset="-157.2"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#d97706" stroke-width="26" stroke-dasharray="40.0 376.99" stroke-dashoffset="-217.9"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#b45309" stroke-width="26" stroke-dasharray="38.1 376.99" stroke-dashoffset="-257.9"/>
+                <circle cx="90" cy="90" r="60" fill="none" stroke="#fdba74" stroke-width="26" stroke-dasharray="81.0 376.99" stroke-dashoffset="-296.0"/>
+              </g>
+              <text x="90" y="87" text-anchor="middle" fill="var(--text-muted)" font-size="10">전 종목</text>
+              <text x="90" y="103" text-anchor="middle" fill="var(--text)" font-size="12" font-weight="700">8,220만원</text>
+            </svg>
+          </div>
+          <div class="holdings-list">
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#f59e0b;width:8px;height:8px;"></span>TIGER 반도체TOP10</div>
+              <div class="holding-metrics">
+                <div class="holding-val">2,080만원 <span class="holding-sub">(25.3%)</span></div>
+                <div class="holding-sub">주식형 ETF</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#fbbf24;width:8px;height:8px;"></span>TIGER 미국테크TOP10</div>
+              <div class="holding-metrics">
+                <div class="holding-val">1,348만원 <span class="holding-sub">(16.4%)</span></div>
+                <div class="holding-sub">주식형 ETF</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#fcd34d;width:8px;height:8px;"></span>KODEX 미국S&amp;P500</div>
+              <div class="holding-metrics">
+                <div class="holding-val">1,323만원 <span class="holding-sub">(16.1%)</span></div>
+                <div class="holding-sub">지수형 ETF</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#d97706;width:8px;height:8px;"></span>KODEX 200</div>
+              <div class="holding-metrics">
+                <div class="holding-val">871만원 <span class="holding-sub">(10.6%)</span></div>
+                <div class="holding-sub">지수형 ETF</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#b45309;width:8px;height:8px;"></span>ACE 테슬라밸류체인</div>
+              <div class="holding-metrics">
+                <div class="holding-val">830만원 <span class="holding-sub">(10.1%)</span></div>
+                <div class="holding-sub">테마형 ETF</div>
+              </div>
+            </div>
+            <div class="holding-item">
+              <div class="holding-name"><span class="dot" style="background:#fdba74;width:8px;height:8px;"></span>기타 개별 보유 ETF</div>
+              <div class="holding-metrics">
+                <div class="holding-val">1,768만원 <span class="holding-sub">(21.5%)</span></div>
+                <div class="holding-sub">분산 보유</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      자산현황 대시보드 · 기준일 2026-12-22 · 검색엔진 노출 차단(noindex) 적용
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('themeToggle');
+      const root = document.documentElement;
+      btn.addEventListener('click', function () {
+        const isDark = root.getAttribute('data-theme') === 'dark';
+        root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        btn.textContent = isDark ? '다크 모드로 전환' : '라이트 모드로 전환';
+      });
+    })();
+  </script>
+</body>
+</html>
