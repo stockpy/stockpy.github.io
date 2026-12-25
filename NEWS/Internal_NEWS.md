@@ -1,7 +1,16 @@
-<head><meta charset="utf-8"><title>Vers : 20261225_1822 </title></head>
-<center>Vers : 20261225_1822 </center>
-<center>Vers : 20261226_0322 </center>
+<head><meta charset="utf-8"><title>Vers : 20261225_2306 </title></head>
+<center>Vers : 20261225_2306 </center>
+<center>Vers : 20261226_0806 </center>
 <br><br><br>
+#### [FT 기자에 따르면 키예프가 탄도 미사일 공격을 받고 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862912)
+#### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862911)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862910)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862909)
+#### [핀란드 측, 러시아 군용기가 핀란드 영공을 침범한 것으로 의심된다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862908)
+#### [천연가스 파이프라인 긴급 공지: 2026년 12월 26일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862907)
+#### [“조금의 치유”: 레바논의 새로운 정치가 폭발 사고 피해자들에게 희망을 주고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862906)
+#### [미국 북서부 강 유수량은 79%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862905)
+#### [단독-세르비아 대선 유력 후보, 폭발 원인 불명…러시아를 비난하기엔 시기상조라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862904)
 #### [다음 주 멕시코 기업 실적 발표 주간](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862884)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862883)
 #### [휴전 기간 중 우크라이나 소년이 생애 첫 크리스마스 트리를 보았다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862882)
@@ -61,15 +70,3 @@
 #### [[속보] 저장 히선 바이오머티리얼, 주식 비공개 배정을 통해 자금 조달 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862822)
 #### [[속보] 시안 에스윈 소재 기술, 실리콘 소재 생산 기지 확장 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862821)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/688783.SS/total>
-#### [[속보] 구이저우 교통계획조사설계학원의 최대 주주, 수사 대상에 올라](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862820)
-#### [[속보] 선전 인피노바, 12월 28일 주식 거래 중단 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862819)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002528.SZ/total>
-#### [[속보] 정핑 도로·교량 건설 이사회, 회장 선출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862818)
-#### [[속보] 장시 정방 테크놀로지 이사회, 회장 선출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862817)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002157.SZ/total>
-#### [[속보] 우한 가이드, 적외선 표지판 판매 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862816)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002414.SZ/total>
-#### [교황 레오, AI와 세계 전쟁을 두고 크리스마스를 맞아 ‘경각심’을 일깨우는 호소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862815)
-#### [아마존, 메타·오픈AI와 제휴 논의 중… AI 에이전트가 자사 상품 목록에서 상품을 추천할 수 있도록 하기 위함 - FT](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862814)
-#### [[업데이트 1] 부채에 시달리는 러시아 개발사 사몰레트, 채무 재구조화를 위해 채권자들과 23억 달러 규모의 대출 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862813)
-#### [프랑스 기업 실적 발표 주간 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862812)
