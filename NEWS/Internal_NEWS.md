@@ -1,7 +1,24 @@
-<head><meta charset="utf-8"><title>Vers : 20261225_2306 </title></head>
-<center>Vers : 20261225_2306 </center>
-<center>Vers : 20261226_0806 </center>
+<head><meta charset="utf-8"><title>Vers : 20261226_0447 </title></head>
+<center>Vers : 20261226_0447 </center>
+<center>Vers : 20261226_1347 </center>
 <br><br><br>
+#### [한국, 핵추진 잠수함 건조 착수…미국에 연료 공급 요청](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862928)
+#### [폭우로 인한 에콰도르 산사태로 17명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862927)
+#### [긴장 고조 속 쿠바 근해에서 미 해군 군함 목격](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862926)
+#### [AFP 보도에 따르면, 브라질 양로원 화재로 최소 13명이 사망하고 7명이 부상했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862925)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862924)
+#### [미얀마 군부 지지 지도자, 평화 회의 앞두고 중국 방문 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862923)
+#### [휴전 기간 중 수백 명이 행진하는 가운데 키예프에 크리스마스 조명이 밝혀지다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862922)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862921)
+#### [폭우로 인한 에콰도르 산사태로 17명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862920)
+#### [르브론이 경기에서 승리했고, 브로니는 크리스마스 가족 다툼 속에서 한 순간을 차지했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862919)
+#### [군사 공격에 대한 우려가 고조되는 가운데 쿠바 근해에서 미국 군함이 목격됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862918)
+#### [중국의 실험실 재배 다이아몬드 붐과 수요 감소가 세계 다이아몬드 산업을 압박하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862917)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/1929.HK/total>
+#### [2월 26일까지의 신흥시장 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862916)
+#### [2월 26일까지의 국채 입찰 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862915)
+#### [2월 24일까지의 주요 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862914)
+#### [시장, 크리스마스 휴전 이후 키예프에 미사일 타격 있었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862913)
 #### [FT 기자에 따르면 키예프가 탄도 미사일 공격을 받고 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862912)
 #### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862911)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862910)
@@ -48,25 +65,3 @@
 #### [러시아 정부는 정유소에 도입된 신규 설비가 연료 공급을 늘릴 것이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862838)
 #### [엔다바 PLC <DAVA.N>, 주당 10펜스의 이익 기록할 전망 - 실적 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862837)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/DAVA.K/total>
-#### [방글라데시 여당, 축출된 하시나 전 총리 12월 28일 귀국 예정이라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862836)
-#### [[속보] 다롄 프렌드십, 소유권 변경 절차 진행 중 거래 중단](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862835)
-#### [[속보] 투스 환경과학기술, 거래소가 자사 주식 상장폐지 예정이라고 밝혀…거래 중단될 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862834)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/000826.SZ/total>
-#### [중국, 미국 수출통제 법안이 법으로 제정될 경우 보복 조치를 취하겠다고 위협하며 “막대한 충격”이 있을 것이라고 경고했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862833)
-#### [영국 기업 실적 발표 주간 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862832)
-#### [나토, 핀란드 영공 침범 사건 이후 방어 태세를 강화하겠다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862831)
-#### [[속보] 화시증권의 최대주주, 루저우 징구이 측에 지분 4.9% 양도 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862830)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002926.SZ/total>
-#### [찰스 국왕, 독감에 걸린 카밀라 여사 없이 왕실 일행을 이끌고 크리스마스 교회 예배에 참석](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862829)
-#### [[속보] 베이징 징이 자동화 장비, 반도체 장비 프로젝트에 투자 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862828)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/688652.SS/total>
-#### [12월 18일 기준 인도의 외환보유고, 7,008억 7천만 달러로 감소 - 중앙은행](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862827)
-#### [2018년 12월 해당 주에 인도 정부는 인도중앙은행(RBI)으로부터 미상환 대출이 없었다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862826)
-#### [핀란드, 격추한 물체가 러시아 순항미사일이었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862825)
-#### [안후이 헬리 회장 사임](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862824)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600761.SS/total>
-#### [[속보] 충칭 왕비안 일렉트릭 이사회, 회장 선출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862823)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/603191.SS/total>
-#### [[속보] 저장 히선 바이오머티리얼, 주식 비공개 배정을 통해 자금 조달 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862822)
-#### [[속보] 시안 에스윈 소재 기술, 실리콘 소재 생산 기지 확장 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862821)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/688783.SS/total>
