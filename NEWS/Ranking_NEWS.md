@@ -1,6 +1,6 @@
-<head><meta charset="utf-8"><title>Vers : 20261226_1723 </title></head>
-<center>Vers : 20261226_1723 </center>
-<center>Vers : 20261227_0223 </center>
+<head><meta charset="utf-8"><title>Vers : 20261226_2126 </title></head>
+<center>Vers : 20261226_2126 </center>
+<center>Vers : 20261227_0626 </center>
 <br><br><br>
 #### [‘비트코인 전량 매각’ 발표에 연이틀 상한가…딜레마 빠진 DAT 기업들](https://m.stock.naver.com/news/ranknews/view/029/0003066280)
 #### [바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”](https://m.stock.naver.com/news/ranknews/view/020/0003772606)

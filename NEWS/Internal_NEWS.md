@@ -1,7 +1,23 @@
-<head><meta charset="utf-8"><title>Vers : 20261226_1723 </title></head>
-<center>Vers : 20261226_1723 </center>
-<center>Vers : 20261227_0223 </center>
+<head><meta charset="utf-8"><title>Vers : 20261226_2126 </title></head>
+<center>Vers : 20261226_2126 </center>
+<center>Vers : 20261227_0626 </center>
 <br><br><br>
+#### [스위스, “OSCE가 향후 의장국 운영을 위한 4개년 계획에 합의했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862980)
+#### [[속보] 코인베이스 글로벌, 일부 사용자가 솔라나 네트워크에서 송금 및 수신 지연 현상을 겪을 수 있다고 밝혔다. 매수, 매도, 법정화폐 인출·입금은 정상적으로 이루어진다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862979)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862978)
+#### [천연가스 파이프라인 긴급 공지: 2026년 12월 27일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862977)
+#### [폴란드 군, 러시아 드론이 영공을 침범했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862975)
+#### [폴란드 군, 러시아 드론에 의해 영공 침범당했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862974)
+#### [미국 북서부 강 유수량은 79%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862973)
+#### [플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 성인 1명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862972)
+#### [가자지구에서 이스라엘의 공습으로 어린이를 포함해 9명 사망, 하마스 언론은 지휘관 1명이 사망했다고 보도했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862971)
+#### [일본 삿포로에 폭설이 쏟아져 교통에 차질이 빚어지고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862970)
+#### [캐나다의 로저스, 일부 인터넷·TV 고객에게 사이버 사고 발생…데이터 유출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862968)
+#### [젤렌스키, 러시아가 새해 전 ‘대규모 공격’을 감행할 수 있다고 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862967)
+#### [[속보] 로저스 커뮤니케이션즈, 최근 자사의 일부 인터넷 및 TV 고객에게 영향을 미친 사이버 보안 사고를 확인했다고 밝힘](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862966)
+#### [브라질의 루라, 20년 만에 다보스 포럼에 복귀해 다자주의 추진](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862965)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862964)
 #### [젤렌스키, 러시아가 키예프 발전소에 북한산 미사일을 사용했다고 주장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862963)
 #### [로저스, 사이버 보안 사고 발생 보고… 고객 데이터 유출 가능성 경고 - 글로브 앤 메일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862961)
 #### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862960)
@@ -48,18 +64,3 @@
 #### [2월 26일까지의 국채 입찰 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862915)
 #### [2월 24일까지의 주요 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862914)
 #### [시장, 크리스마스 휴전 이후 키예프에 미사일 타격 있었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862913)
-#### [FT 기자에 따르면 키예프가 탄도 미사일 공격을 받고 있다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862912)
-#### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862911)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862910)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862909)
-#### [핀란드 측, 러시아 군용기가 핀란드 영공을 침범한 것으로 의심된다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862908)
-#### [천연가스 파이프라인 긴급 공지: 2026년 12월 26일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862907)
-#### [“조금의 치유”: 레바논의 새로운 정치가 폭발 사고 피해자들에게 희망을 주고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862906)
-#### [미국 북서부 강 유수량은 79%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862905)
-#### [단독-세르비아 대선 유력 후보, 폭발 원인 불명…러시아를 비난하기엔 시기상조라고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862904)
-#### [다음 주 멕시코 기업 실적 발표 주간](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862884)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862883)
-#### [휴전 기간 중 우크라이나 소년이 생애 첫 크리스마스 트리를 보았다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862882)
-#### [다가오는 캐나다 기업 실적 발표 주간](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862870)
-#### [이탈리아 넥시(Nexi)의 회사 블로그에 따르면, 해커들이 사이버 공격으로 결제 정보를 탈취했다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862869)
-#### [현지 언론 보도에 따르면, 인도 메갈라야주에서 발생한 탄광 폭발 사고로 최소 5명의 근로자가 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862868)
