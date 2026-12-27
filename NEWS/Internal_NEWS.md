@@ -1,7 +1,36 @@
-<head><meta charset="utf-8"><title>Vers : 20261227_1527 </title></head>
-<center>Vers : 20261227_1527 </center>
-<center>Vers : 20261228_0027 </center>
+<head><meta charset="utf-8"><title>Vers : 20261227_2024 </title></head>
+<center>Vers : 20261227_2024 </center>
+<center>Vers : 20261228_0524 </center>
 <br><br><br>
+#### [12월 27일 일요일 오후 3시(미국 동부 표준시) 로이터 미국 스포츠 중계 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863071)
+#### [세르비아의 사이치치, 대선 승리 전망?여론조사 기관](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863069)
+#### [이란 고위 관리, “미국이 이란에 직접 대화를 요청했다”고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863068)
+#### [수단은 국경 분쟁 이후 에티오피아 아디스아바바 주재 대사를 소환했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863067)
+#### [러시아의 우크라이나 키예프 드론 공격으로 1명 사망, 다른 지역에서도 3명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863066)
+#### [크리스마스 휴전 종료 후 러시아 드론이 키예프를 공격했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863065)
+#### [미국 북서부 강 유수량 78%로 감소 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863064)
+#### [미국 민주당과 일부 공화당 의원들, 트럼프의 쿠바 공격에 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863062)
+#### [아시아 모닝 콜 - 글로벌 시장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863061)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/index/.SSEC>
+#### [액시스 은행은 사이버 보안 사고를 감지했으나 운영에는 아무런 영향이 없었다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863060)
+#### [[속보] 액시스 은행, 사이버 보안 사고 발생 확인](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863059)
+#### [키예프 시장, “러시아의 우크라이나 수도 키예프에 대한 드론 공격으로 1명 사망, 6명 부상”이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863058)
+#### [인도 서벵골 주, 셰이크 하시나에 대한 안전 보장 약속…방글라데시, 그녀를 체포하겠다고 다짐](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863057)
+#### [트럼프, 미국에서 소말리아로의 송금 금지 추진](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863056)
+#### [하르키우의 스케이터들, 아이스링크 위에 드론 방지망이 설치된 채 ‘있는 그대로’의 삶을 살아가다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863055)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863054)
+#### [트럼프, 소말리아인들이 미국에서 소말리아로 송금하는 것을 금지하려 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863053)
+#### [[속보 1] 소식통에 따르면, 폭발물을 실은 드론이 이라크 내 이란 쿠르드 반정부 단체의 캠프를 공격했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863052)
+#### [스누피와 맥둘, 거대한 풍선 퍼레이드로 홍콩 ‘워터프론트’를 장악하다?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863051)
+#### [스누피와 맥둘, 거대한 풍선 퍼레이드로 홍콩 ‘워터프론트’를 장악하다?](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863050)
+#### [소식통에 따르면, 폭발물을 실은 드론이 이라크 내 이란 쿠르드 반정부 단체의 캠프를 공격했다고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863049)
+#### [온타리오주 브룩필드의 189 MW 프린스 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863048)
+#### [보다폰, 크리스마스 전 사이버 공격을 당했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863047)
+#### [NHC 열대 기상 전망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863046)
+#### [“모든 것을 잃는다고 상상해 보세요”: 남미에 심각한 홍수와 산사태 발생](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863045)
+#### [아이티, 2027년 대통령 선거 후보 명단에서 전 대통령 제외](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863044)
+#### [타임스 보도에 따르면, 보다폰이 크리스마스 전에 사이버 공격을 당했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863042)
+#### [슬로바키아 야당 지도자, 피코 총리가 푸틴 대통령과의 회담을 위해 모스크바로 향한다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863041)
 #### [젤렌스키 대통령, “우크라이나가 사상 처음으로 자국산 미사일만을 사용해 러시아를 공격했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863040)
 #### [크리스마스 전, 보다폰이 사이버 공격을 당했다 - 더 타임스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863039)
 #### [폭발 사고에 대해 러시아를 비난하기에는 아직 이르다: 세르비아 대선 유력 후보](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863038)
@@ -42,38 +71,3 @@
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/000488.SZ/total>
 #### [[속보] 후베이 싱파 화학 주주, 회사 지분 추가 확보 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863008)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600141.SS/total>
-#### [[속보] 중국국유화학공사의 1~11월 수주액, 총 3,742억 위안 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863007)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/601117.SS/total>
-#### [[속보] 시안 관광, 주식 거래 재개 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863006)
-#### [[속보] 다이안 다이아그노스틱스, 사명 변경 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863005)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/300244.SZ/total>
-#### [[속보] 허난 핑가오 전기 및 자회사들, 국가전력망 조달 프로젝트 입찰 수주](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863004)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600312.SS/total>
-#### [[속보] 하이스코 제약, 상하이 부동산 매입 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863003)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002653.SZ/total>
-#### [캐나다 기업, 셰이크 자예드 시티 제7지구 내 부지 매입 현황 업데이트](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863002)
-#### [러시아는 우크라이나 오데사 인근에서 화물선을 공격했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863001)
-#### [네팔 헬기 추락 사고로 4명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863000)
-#### [치명적인 군수 공장 폭발 사고의 여파 속에 세르비아, 대통령 선거 실시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862999)
-#### [일렉트로룩스는 호주 온라인 스토어를 대상으로 한 사이버 공격으로 인해 1만 8천 명의 고객이 영향을 받을 수 있다고 밝혔습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862998)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862997)
-#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862996)
-#### [주목할 요인 - 12월 27일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862995)
-#### [머스크는 스페이스X가 주장된 미국 내 자녀 명의 계좌로 주식 2주를 양도할 것이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862994)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862993)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862992)
-#### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862991)
-#### [[업데이트 1] 삼성과의 경쟁이 치열해지는 가운데 SK하이닉스, HBM4E 칩 생산 개시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862990)
-#### [SK하이닉스, 변화하는 고객 수요에 선제적으로 대응하기 위해 8-high HBM4E 생산 착수](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862989)
-#### [코인베이스, 해커들이 버그를 악용해 회사 자금을 훔쳤다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862988)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
-#### [코인베이스는 해커들이 버그를 악용해 회사 자금을 훔쳤다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862987)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
-#### [치명적인 군수 공장 폭발 사고의 여파로 어두운 그림자가 드리운 가운데, 세르비아가 대통령 선거를 치른다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862986)
-#### [업데이트 1-플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 여성 1명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862985)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862984)
-#### [플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 여성 1명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862983)
-#### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862982)
-#### [[속보] 미국 FDA, 애보트가 변질 위험으로 인해 일부 치료용 영양 제품을 리콜한다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862981)
-#### [스위스, “OSCE가 향후 의장국 운영을 위한 4개년 계획에 합의했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862980)
