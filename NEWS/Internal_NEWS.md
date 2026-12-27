@@ -1,7 +1,20 @@
-<head><meta charset="utf-8"><title>Vers : 20261226_2126 </title></head>
-<center>Vers : 20261226_2126 </center>
-<center>Vers : 20261227_0626 </center>
+<head><meta charset="utf-8"><title>Vers : 20261227_0112 </title></head>
+<center>Vers : 20261227_0112 </center>
+<center>Vers : 20261227_1012 </center>
 <br><br><br>
+#### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862991)
+#### [[업데이트 1] 삼성과의 경쟁이 치열해지는 가운데 SK하이닉스, HBM4E 칩 생산 개시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862990)
+#### [SK하이닉스, 변화하는 고객 수요에 선제적으로 대응하기 위해 8-high HBM4E 생산 착수](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862989)
+#### [코인베이스, 해커들이 버그를 악용해 회사 자금을 훔쳤다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862988)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
+#### [코인베이스는 해커들이 버그를 악용해 회사 자금을 훔쳤다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862987)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
+#### [치명적인 군수 공장 폭발 사고의 여파로 어두운 그림자가 드리운 가운데, 세르비아가 대통령 선거를 치른다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862986)
+#### [업데이트 1-플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 여성 1명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862985)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862984)
+#### [플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 여성 1명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862983)
+#### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862982)
+#### [[속보] 미국 FDA, 애보트가 변질 위험으로 인해 일부 치료용 영양 제품을 리콜한다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862981)
 #### [스위스, “OSCE가 향후 의장국 운영을 위한 4개년 계획에 합의했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862980)
 #### [[속보] 코인베이스 글로벌, 일부 사용자가 솔라나 네트워크에서 송금 및 수신 지연 현상을 겪을 수 있다고 밝혔다. 매수, 매도, 법정화폐 인출·입금은 정상적으로 이루어진다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862979)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
@@ -52,15 +65,3 @@
 #### [긴장 고조 속 쿠바 근해에서 미 해군 군함 목격](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862926)
 #### [AFP 보도에 따르면, 브라질 양로원 화재로 최소 13명이 사망하고 7명이 부상했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862925)
 #### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862924)
-#### [미얀마 군부 지지 지도자, 평화 회의 앞두고 중국 방문 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862923)
-#### [휴전 기간 중 수백 명이 행진하는 가운데 키예프에 크리스마스 조명이 밝혀지다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862922)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862921)
-#### [폭우로 인한 에콰도르 산사태로 17명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862920)
-#### [르브론이 경기에서 승리했고, 브로니는 크리스마스 가족 다툼 속에서 한 순간을 차지했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862919)
-#### [군사 공격에 대한 우려가 고조되는 가운데 쿠바 근해에서 미국 군함이 목격됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862918)
-#### [중국의 실험실 재배 다이아몬드 붐과 수요 감소가 세계 다이아몬드 산업을 압박하고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862917)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/1929.HK/total>
-#### [2월 26일까지의 신흥시장 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862916)
-#### [2월 26일까지의 국채 입찰 일정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862915)
-#### [2월 24일까지의 주요 경제 행사](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862914)
-#### [시장, 크리스마스 휴전 이후 키예프에 미사일 타격 있었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862913)
