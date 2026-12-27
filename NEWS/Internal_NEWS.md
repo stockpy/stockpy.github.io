@@ -1,7 +1,45 @@
-<head><meta charset="utf-8"><title>Vers : 20261227_0816 </title></head>
-<center>Vers : 20261227_0816 </center>
-<center>Vers : 20261227_1716 </center>
+<head><meta charset="utf-8"><title>Vers : 20261227_1527 </title></head>
+<center>Vers : 20261227_1527 </center>
+<center>Vers : 20261228_0027 </center>
 <br><br><br>
+#### [젤렌스키 대통령, “우크라이나가 사상 처음으로 자국산 미사일만을 사용해 러시아를 공격했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863040)
+#### [크리스마스 전, 보다폰이 사이버 공격을 당했다 - 더 타임스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863039)
+#### [폭발 사고에 대해 러시아를 비난하기에는 아직 이르다: 세르비아 대선 유력 후보](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863038)
+#### [[업데이트 1] 소식통에 따르면 일본의 SMFG가 인도의 예스뱅크를 인수할 계획이라고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863037)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/8316.T/total>
+#### [이란, “이전보다 더 강력하게” 핵 활동을 계속하겠다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863036)
+#### [월가 주간 전망-투자자들, 변동성 심했던 미국 증시의 한 해를 마무리하며 연준 회의록에 주목](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863035)
+#### [이스라엘 중앙은행 총재 아미르 야론, 사임 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863034)
+#### [“극심한 더위”: 치명적인 크리스마스 화재로 브라질 양로원이 전소됐다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863033)
+#### [[속보] 예스뱅크, 자금 조달 안건 심의 및 승인을 위해 2026년 12월 30일 이사회 소집 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863032)
+#### [이스라엘 중앙은행 총재 아미르 야론 사임 - 성명](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863031)
+#### [젤렌스키 대통령, “우크라이나가 자국 탄도미사일을 이용해 러시아 미사일 공장을 타격했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863030)
+#### [인도 정부, 셰이크 하시나의 방글라데시 귀국 계획에 대한 안전 보장 약속](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863029)
+#### [BUZZ-도쿄 증시 마감-크리스마스를 맞아 외환 시장 거래가 소강상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863028)
+#### [TranAlta 온타리오의 198 MW 울프 아일랜드 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863027)
+#### [전쟁으로 재정난이 심화되면서 이란은 군사비 지출을 최우선으로 삼고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863026)
+#### [닛케이 보도에 따르면 일본의 SMBC가 인도의 예스뱅크를 인수할 계획이라고 한다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863025)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/8316.T/total>
+#### [[속보] 일본 SMFG, 1조 3천억 엔 규모로 인도 예스뱅크 인수 예정 - 닛케이](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863024)
+#### [노르웨이의 가스스코, 예기치 못한 가스 공급 중단 기간 단축](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863023)
+#### [트랜살타 온타리오의 200MW 멜란크톤(아마란스) 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863022)
+#### [[속보] 제너텍 유니버설 메디컬, 시장 변동성으로 인해 중국 내 채권 발행 계획 취소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863021)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/2666.HK/total>
+#### [스위스 리터(Rieter), 독일 하인스베르크 공장에서 100명 감원 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863020)
+#### [[속보] 호라이즌 로보틱스, BYD와 전략적 협력 기본 협정 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863019)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/9660.HK/total>
+#### [중국, 미국 무역 장벽 조사 마무리…조사 결과 발표 보류](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863018)
+#### [이스라엘의 포격으로 시리아 남부의 물 펌프장이 피해를 입었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863017)
+#### [[속보] 충칭 철강, 자사주 매입 계획](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863016)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/601005.SS/total>
+#### [중국 상무부, 미국 무역 장벽 조사 마무리했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863015)
+#### [이란, 핵 활동을 “이전보다 더 강력하게” 지속할 것이라고 핵 담당 수장이 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863014)
+#### [엔브리지 온타리오의 182 MW 언더우드 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863013)
+#### [스위스 리터(Rieter), 독일 하인스베르크 공장 폐쇄 예정… 최대 주주 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863012)
+#### [[속보] 인벤티스바이오, 심세르 제약 그룹 계열사들과 계약 체결](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863011)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/688382.SS/total>
+#### [[속보] 산동 천밍 페이퍼, 채무 면제 승인 받아](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863010)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/000488.SZ/total>
 #### [[속보] 후베이 싱파 화학 주주, 회사 지분 추가 확보 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863008)
 #### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600141.SS/total>
 #### [[속보] 중국국유화학공사의 1~11월 수주액, 총 3,742억 위안 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863007)
@@ -39,35 +77,3 @@
 #### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862982)
 #### [[속보] 미국 FDA, 애보트가 변질 위험으로 인해 일부 치료용 영양 제품을 리콜한다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862981)
 #### [스위스, “OSCE가 향후 의장국 운영을 위한 4개년 계획에 합의했다”고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862980)
-#### [[속보] 코인베이스 글로벌, 일부 사용자가 솔라나 네트워크에서 송금 및 수신 지연 현상을 겪을 수 있다고 밝혔다. 매수, 매도, 법정화폐 인출·입금은 정상적으로 이루어진다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862979)
-#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/COIN.O/total>
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862978)
-#### [천연가스 파이프라인 긴급 공지: 2026년 12월 27일 기준 서던 천연가스 파이프라인 현황](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862977)
-#### [폴란드 군, 러시아 드론이 영공을 침범했다고 발표](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862975)
-#### [폴란드 군, 러시아 드론에 의해 영공 침범당했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862974)
-#### [미국 북서부 강 유수량은 79%로 변함없이 유지됐다 - NWRFC](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862973)
-#### [플로리다에서 발생한 대규모 칼부림 사건으로 어린이 3명과 성인 1명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862972)
-#### [가자지구에서 이스라엘의 공습으로 어린이를 포함해 9명 사망, 하마스 언론은 지휘관 1명이 사망했다고 보도했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862971)
-#### [일본 삿포로에 폭설이 쏟아져 교통에 차질이 빚어지고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862970)
-#### [캐나다의 로저스, 일부 인터넷·TV 고객에게 사이버 사고 발생…데이터 유출](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862968)
-#### [젤렌스키, 러시아가 새해 전 ‘대규모 공격’을 감행할 수 있다고 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862967)
-#### [[속보] 로저스 커뮤니케이션즈, 최근 자사의 일부 인터넷 및 TV 고객에게 영향을 미친 사이버 보안 사고를 확인했다고 밝힘](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862966)
-#### [브라질의 루라, 20년 만에 다보스 포럼에 복귀해 다자주의 추진](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862965)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862964)
-#### [젤렌스키, 러시아가 키예프 발전소에 북한산 미사일을 사용했다고 주장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862963)
-#### [로저스, 사이버 보안 사고 발생 보고… 고객 데이터 유출 가능성 경고 - 글로브 앤 메일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862961)
-#### [노르웨이의 Gassco, 예기치 못한 가스 공급 중단 사태에 대응](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862960)
-#### [르노, 엔진 화재 위험으로 알핀 모델 긴급 리콜 발표 - 블룸버그 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862957)
-#### [팔레스타인 당국에 따르면, 이스라엘의 가자 지구 공습으로 8명이 사망했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862954)
-#### [크리스마스 휴전 이후 러시아의 공격으로 키예프 아파트들이 피해를 입었다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862953)
-#### [이란 외무장관, 이라크에 침착함을 촉구하며 각 단체에 자제를 당부](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862951)
-#### [이라크, 카타이브 헤즈볼라의 위협에 따라 전국적으로 보안군을 최고 경계 태세에 돌입시켰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862950)
-#### [[속보] KPMG 인터내셔널, KPMG 오스트레일리아 지원을 위한 자금 지원 방안을 승인했다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862949)
-#### [몰디브, 금지 조치에 대한 비판이 제기된 후 크리스마스 행사와 관련해 관광객들에게 안심 메시지를 전했다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862948)
-#### [소방차 가격이 두 배로 올랐고, 납품이 수년이나 지연되고 있다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862947)
-#### [예멘의 후티 반군은 사우디 수도 리야드에 있는 발전소 두 곳을 공격 대상으로 삼았다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862946)
-#### [이라크의 카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 대피할 것을 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862945)
-#### [이탈리아 넥시(Nexi), 해킹으로 4만 2천 건의 거래와 관련된 카드 정보가 유출되었다고 밝혀](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862944)
-#### [축출된 방글라데시 하시나 전 총리, 복귀 계획 재확인… 정부는 이를 일축](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862943)
-#### [이라크의 카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 대피할 것을 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862942)
-#### [파키스탄, 배릭 광산 공격 보도와 관련해 알자지라의 활동을 중단시켰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862941)
