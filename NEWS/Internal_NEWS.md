@@ -1,7 +1,30 @@
-<head><meta charset="utf-8"><title>Vers : 20261227_0112 </title></head>
-<center>Vers : 20261227_0112 </center>
-<center>Vers : 20261227_1012 </center>
+<head><meta charset="utf-8"><title>Vers : 20261227_0816 </title></head>
+<center>Vers : 20261227_0816 </center>
+<center>Vers : 20261227_1716 </center>
 <br><br><br>
+#### [[속보] 후베이 싱파 화학 주주, 회사 지분 추가 확보 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863008)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600141.SS/total>
+#### [[속보] 중국국유화학공사의 1~11월 수주액, 총 3,742억 위안 기록](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863007)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/601117.SS/total>
+#### [[속보] 시안 관광, 주식 거래 재개 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863006)
+#### [[속보] 다이안 다이아그노스틱스, 사명 변경 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863005)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/300244.SZ/total>
+#### [[속보] 허난 핑가오 전기 및 자회사들, 국가전력망 조달 프로젝트 입찰 수주](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863004)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/600312.SS/total>
+#### [[속보] 하이스코 제약, 상하이 부동산 매입 예정](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863003)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/002653.SZ/total>
+#### [캐나다 기업, 셰이크 자예드 시티 제7지구 내 부지 매입 현황 업데이트](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863002)
+#### [러시아는 우크라이나 오데사 인근에서 화물선을 공격했다고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863001)
+#### [네팔 헬기 추락 사고로 4명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2863000)
+#### [치명적인 군수 공장 폭발 사고의 여파 속에 세르비아, 대통령 선거 실시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862999)
+#### [일렉트로룩스는 호주 온라인 스토어를 대상으로 한 사이버 공격으로 인해 1만 8천 명의 고객이 영향을 받을 수 있다고 밝혔습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862998)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 2 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862997)
+#### [크루거 에너지 온타리오의 101 MW 포트 알마 1 풍력 발전소 가동 중단 - 온타리오 IESO](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862996)
+#### [주목할 요인 - 12월 27일](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862995)
+#### [머스크는 스페이스X가 주장된 미국 내 자녀 명의 계좌로 주식 2주를 양도할 것이라고 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862994)
+#### 종목정보 : <https://m.stock.naver.com/worldstock/stock/SPCX.O/total>
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862993)
+#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862992)
 #### [칠레 법원, 앵글로 아메리칸의 구리 광산 가동 중단 기간 연장을 명령](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862991)
 #### [[업데이트 1] 삼성과의 경쟁이 치열해지는 가운데 SK하이닉스, HBM4E 칩 생산 개시](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862990)
 #### [SK하이닉스, 변화하는 고객 수요에 선제적으로 대응하기 위해 8-high HBM4E 생산 착수](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862989)
@@ -48,20 +71,3 @@
 #### [축출된 방글라데시 하시나 전 총리, 복귀 계획 재확인… 정부는 이를 일축](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862943)
 #### [이라크의 카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 대피할 것을 경고](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862942)
 #### [파키스탄, 배릭 광산 공격 보도와 관련해 알자지라의 활동을 중단시켰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862941)
-#### [아르고스(Argos) 인수업체 스위프트 파트너스(Swift Partners), 세인즈버리(Sainsbury’s) 인수 거래 앞두고 5억 파운드 자금 조달 확보 - 스카이 뉴스](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862940)
-#### [미국 소방차 제조사, 사업 확장에도 불구하고 미처리 주문 물량 해소에 고전](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862939)
-#### [크리스마스 당일 브라질 양로원 화재로 최소 14명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862938)
-#### [노르웨이의 가스스코, 예기치 못한 가스 공급 중단 기간 연장](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862937)
-#### [콩고, 에볼라 발병으로 인한 사망자 수 7,000명 넘어](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862936)
-#### [정부 자료에 따르면 콩고 에볼라 사망자 수가 7,000명을 넘어섰다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862935)
-#### [노르웨이 트롤 A 가스 시설, 예기치 못한 가동 중단 - 전력 거래소](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862934)
-#### [노르웨이의 Gassco는 12월 26일 08:10부터 12월 27일 04:59까지 트롤 가스전에서 하루 12.0 mcm 규모의 생산 중단을 예정하고 있습니다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862933)
-#### [폭설로 인한 눈사태와 낙석으로 인도 카슈미르에서 7명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862932)
-#### [보코 하람의 공격으로 차드 군인 56명 사망…군 당국 성명](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862931)
-#### [엘니뇨로 인한 폭우로 최소 17명 사망… 에콰도르, 토사 제거 작업 진행 중](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862930)
-#### [400 방공 시스템을 구매할 계획이 없다는 입장을 밝혔다](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862929)
-#### [한국, 핵추진 잠수함 건조 착수…미국에 연료 공급 요청](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862928)
-#### [폭우로 인한 에콰도르 산사태로 17명 사망](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862927)
-#### [긴장 고조 속 쿠바 근해에서 미 해군 군함 목격](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862926)
-#### [AFP 보도에 따르면, 브라질 양로원 화재로 최소 13명이 사망하고 7명이 부상했다.](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862925)
-#### [천연가스 파이프라인 긴급 공지: 테네시 가스 파이프라인의 현재 파이프라인 상태 - 파이프라인 상태](https://m.stock.naver.com/news/worldnews/view/fnGuide/2862924)
